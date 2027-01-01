@@ -164,7 +164,7 @@ def test_fastapi_rest_websocket_and_read_only_enforcement(
         hdata = health.json()
         assert hdata["read_only_telemetry"] is True
         assert hdata["models_loaded"] is True
-        assert hdata["version"] == "2.4.0"
+        assert hdata["version"] == "4.2.0"
 
         # Non-401 session probe works cleanly before login
         probe = client.get("/api/auth/session")

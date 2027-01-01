@@ -1,13 +1,13 @@
-# MempoolSentinel `v2.4`
+# MempoolSentinel `v4.2`
 
-![Version](https://img.shields.io/badge/version-v2.4.0-06B6D4)
+![Version](https://img.shields.io/badge/version-v4.2.0-06B6D4)
 ![Telemetry](https://img.shields.io/badge/Bitcoin-Read--Only%20Telemetry-0F172A)
 ![Backend](https://img.shields.io/badge/Backend-FastAPI%20%7C%20WebSocket-06B6D4)
 ![Frontend](https://img.shields.io/badge/Frontend-React%2019%20%7C%20Cytoscape.js-06B6D4)
 ![ML](https://img.shields.io/badge/ML-GraphSAGE%20%7C%20IForest%20%7C%20LSTM%20%7C%20SHAP-F59E0B)
 ![Deploy](https://img.shields.io/badge/Deploy-Docker%20%7C%20Render-06B6D4)
 
-**Version 2.4 (`v2.4.0`) — AI-Based Bitcoin Mempool Surveillance & Explainable Forensic Engine**
+**Version 4.2 (`v4.2.0`) — AI-Based Bitcoin Mempool Surveillance & Explainable Forensic Engine**
 
 MempoolSentinel is a personal portfolio project delivering real-time, **external, read-only** pre-confirmation surveillance of the Bitcoin mempool. Rather than waiting for transactions to confirm in a block, it observes unconfirmed traffic as it enters the mempool, constructs an evolving transaction-address graph, scores anomalies using a three-view AI ensemble (**GraphSAGE + Isolation Forest + LSTM**), and translates every alert into investigator-facing **SHAP + rule-based reason codes** inside an authenticated dark-mode forensic command center.
 
@@ -56,13 +56,24 @@ BITSENTINEL_v2.4/
 │   ├── Dockerfile                # Backend container image (CPU-only PyTorch)
 │   └── tests/                    # Automated pytest suite (8 tests)
 ├── frontend/
+│   ├── public/assets/            # Branded BitSentinel logo, favicon & cyber-forensic backgrounds
+│   │   ├── logo.png
+│   │   ├── favicon.png
+│   │   ├── bg-login.jpg
+│   │   ├── bg-dashboard.jpg
+│   │   └── bg-hex.jpg
 │   ├── src/
-│   │   ├── App.tsx               # Session bootstrap, WS stream, 3-column layout & v2.4.0 footer
+│   │   ├── App.tsx               # SidebarProvider, hash routing, session bootstrap, WS & v4.2.0 footer
 │   │   ├── api/client.ts         # Cookie-authenticated REST/WS helpers & 401 redirect handler
-│   │   ├── types/mempool.ts      # TypeScript contracts for auth, telemetry, graph & XAI payloads
+│   │   ├── config/navigationConfig.ts # 8-route investigator sidebar taxonomy
+│   │   ├── context/SidebarContext.tsx # Collapse persistence (Ctrl/Cmd+B), mobile drawer & ingestion source
+│   │   ├── types/
+│   │   │   ├── mempool.ts        # TypeScript contracts for auth, telemetry, graph & XAI payloads
+│   │   │   └── navigation.ts     # Sidebar route, telemetry & investigator profile types
 │   │   └── components/
-│   │       ├── LoginPage.tsx         # Cyber-Forensic sign-in screen with public /api/health strip
-│   │       ├── TopTelemetryBar.tsx   # TPS, unconfirmed count, latency (<1s), mode toggle, session & Logout
+│   │       ├── layout/           # Collapsible forensic Sidebar, Header, NavGroup, Footer & RouteViews
+│   │       ├── LoginPage.tsx         # Branded sign-in screen with flowing wave bg & public /api/health strip
+│   │       ├── TopTelemetryBar.tsx   # Branded logo, TPS, unconfirmed count, latency (<1s), mode toggle & Logout
 │   │       ├── LiveTransactionFeed.tsx # Real-time alert table with risk bars & XAI tags
 │   │       ├── GraphExplorer.tsx     # Cytoscape.js multi-hop graph (Dagre / CoSE layouts)
 │   │       └── XaiDrawer.tsx         # Rationale, model breakdown, SHAP bars, sparkline, analyst actions
@@ -138,7 +149,7 @@ On first startup, `backend/auth.py` initializes a local SQLite user store (`back
 
 | Method & Path | Auth | Purpose |
 | --- | :---: | --- |
-| `GET /api/health` | Public | Service status, version (`2.4.0`), transport (`kafka` / `memory`), graph store (`neo4j` / `embedded_networkx`), read-only flag |
+| `GET /api/health` | Public | Service status, version (`4.2.0`), transport (`kafka` / `memory`), graph store (`neo4j` / `embedded_networkx`), read-only flag |
 | `GET /api/auth/session` | Public | Non-`401` session probe used on app bootstrap |
 | `POST /api/auth/login` | Public | Verify credentials, set `HttpOnly` `ms_session` cookie & return bearer token |
 | `POST /api/auth/logout` | Public | Revoke active session `jti` server-side and close matching WebSocket streams |
@@ -207,10 +218,10 @@ npm run dev
 
 `render.yaml` and the root multi-stage `Dockerfile` package the compiled React dashboard and FastAPI REST/WebSocket backend into **one same-origin container** (CPU-only PyTorch, single-worker `uvicorn --proxy-headers`, in-memory event bus, embedded NetworkX graph, and `HttpOnly; Secure` session cookies).
 
-1. Push `main` and tag `v2.4` to GitHub.
+1. Push `main` and tag `v4.2` to GitHub.
 2. In Render, click **New + → Blueprint**, select this repository, and approve `render.yaml` (service `bitsentinel-mempool`, free tier).
 3. Set `AUTH_DEMO_PASSWORD` when prompted (Render auto-generates `AUTH_SECRET_KEY`).
-4. Health check monitors `GET /api/health` (`version: "2.4.0"`). Once live, sign in at `https://<your-service>.onrender.com` as `analyst`.
+4. Health check monitors `GET /api/health` (`version: "4.2.0"`). Once live, sign in at `https://<your-service>.onrender.com` as `analyst`.
 
 > **Note:** On Render's Free tier, `auth.db` lives on ephemeral storage and automatically re-seeds from `AUTH_DEMO_USERNAME` / `AUTH_DEMO_PASSWORD` on redeploy. Uncomment the `disk:` block in `render.yaml` on a paid plan to persist runtime user changes.
 
@@ -223,11 +234,12 @@ npm run dev
 - **Top Telemetry Bar**: Live TPS, Active Unconfirmed Tx count, Avg Latency (`<1s` badge), `Live Mempool` vs. `Deterministic Replay` toggle, search filter, `"Trigger Replay Burst"` button, and signed-in analyst pill with `Logout`.
 - **Interactive Multi-Hop Graph Explorer**: Cytoscape.js graph with distinct Transaction & Address icons, dashed crimson anomalous edges, `Dagre` / `CoSE` layout switcher, `1H` / `2H` / `3H` hop selector, zoom/pan/fit controls, and node pivot inspector.
 - **Explainable Investigator Drawer**: Composite `0–100` risk ring, plain-language rationale, GraphSAGE / Isolation Forest / LSTM score bars, diverging SHAP feature contribution chart, temporal burst sparkline, and `Flag Suspicious` / `Dismiss False Positive` / `Export Evidence JSON` actions.
-- **Version Visibility**: `v2.4.0` is reported by `GET /api/health`, the browser title (`MempoolSentinel v2.4`), the Login Page header/footer, and the dashboard footer.
+- **Version Visibility**: `v4.2.0` is reported by `GET /api/health`, the browser title (`MempoolSentinel v4.2`), the Login Page header/footer, the Sidebar header, Audit Settings, and the dashboard footer.
 
 ---
 
 ## Version History
 
+- **`v4.2.0`**: Final branded release — integrated BitSentinel coin logo & favicon, flowing mempool-wave Login Page background, circuit-trace dashboard backdrop, cropped hex-network accent cards, collapsible forensic navigation sidebar (`Ctrl/Cmd + B`, mobile slide-over drawer, 8 hash-synced routes, ingestion switcher, `RouteViews`), and updated `v4.2.0` metadata across API/UI.
 - **`v2.4.0`**: Standalone **MempoolSentinel** release — FastAPI + PBKDF2/`HttpOnly` auth & Login Page, calibrated GraphSAGE + Isolation Forest + LSTM + SHAP pipeline (`T = 0.80`), React 19 + Cytoscape.js Cyber-Forensic dashboard, Kafka/Neo4j + offline local fallbacks, and single-container Render deployment (`Dockerfile`, `.dockerignore`, `render.yaml`).
 - **`v2.3` (archived locally)**: Preserved on branch `backup/v2.3-pre-upgrade` and tag `v2.3-backup-pre-upgrade`.

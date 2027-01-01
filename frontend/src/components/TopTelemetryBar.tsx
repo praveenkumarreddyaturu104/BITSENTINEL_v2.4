@@ -57,17 +57,17 @@ export const TopTelemetryBar: React.FC<TopTelemetryBarProps> = ({
 
   return (
     <header className="shrink-0 border-b border-[#1F2937] bg-[#0B111E]/95 backdrop-blur-md px-3 py-2">
-      <div className="flex flex-wrap xl:flex-nowrap items-center justify-between gap-2">
+      <div className="flex flex-wrap 2xl:flex-nowrap items-center justify-between gap-2">
         {/* Branding */}
         <div className="flex items-center gap-2.5 min-w-0 shrink-0">
-          <div className="relative flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-cyan-500/40 bg-cyan-500/10 shadow-[0_0_20px_rgba(6,182,212,0.18)]">
-            <svg viewBox="0 0 24 24" className="h-4 w-4 text-cyan-400" fill="none" stroke="currentColor" strokeWidth="1.9">
-              <path d="M12 2L4 6v6c0 5.1 3.4 9.5 8 10.5 4.6-1 8-5.4 8-10.5V6l-8-4z" />
-              <circle cx="12" cy="11" r="2.2" fill="currentColor" stroke="none" />
-              <path d="M8.5 14.5l2-2M15.5 14.5l-2-2M12 6.5v2.3" strokeLinecap="round" />
-            </svg>
+          <div className="relative flex h-9 w-9 shrink-0 items-center justify-center">
+            <img
+              src="/assets/logo.png"
+              alt="BitSentinel Mempool Surveillance"
+              className="h-9 w-9 rounded-full object-contain drop-shadow-[0_0_12px_rgba(245,158,11,0.22)]"
+            />
             <span
-              className={`absolute -right-0.5 -top-0.5 h-2 w-2 rounded-full border-2 border-[#0B111E] ${
+              className={`absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border-2 border-[#0B111E] ${
                 wsConnected ? 'bg-cyan-400' : 'bg-amber-400'
               }`}
             />

@@ -59,7 +59,7 @@ class HealthResponse(BaseModel):
     graph_backend: str
     models_loaded: bool
     processed_transactions: int
-    version: str = "2.4.0"
+    version: str = "4.2.0"
 
 
 class TelemetrySummary(BaseModel):

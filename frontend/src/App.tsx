@@ -1,5 +1,5 @@
-import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { Loader2, Shield } from 'lucide-react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Loader2, Search, Shield } from 'lucide-react';
 import {
   buildWsUrl,
   fetchGraph,
@@ -16,6 +16,14 @@ import { LiveTransactionFeed } from './components/LiveTransactionFeed';
 import { LoginPage } from './components/LoginPage';
 import { TopTelemetryBar } from './components/TopTelemetryBar';
 import { XaiDrawer } from './components/XaiDrawer';
+import { Sidebar } from './components/layout/Sidebar';
+import {
+  AuditSettingsView,
+  CaseHistoryView,
+  ModelTelemetryView,
+  XaiReasonsSummary,
+} from './components/layout/RouteViews';
+import { SidebarProvider, useSidebar } from './context/SidebarContext';
 import type {
   AuthUser,
   GraphPayload,
@@ -24,10 +32,51 @@ import type {
   Telemetry,
   WsMessage,
 } from './types/mempool';
+import type {
+  DataSourceMode,
+  InvestigatorProfile,
+  NavRouteId,
+  StreamTelemetry,
+} from './types/navigation';
 
 const MAX_TX_ITEMS = 160;
 
+const ROUTE_HASH_MAP: Record<NavRouteId, string> = {
+  'live-mempool': '#/mempool',
+  'high-risk-alerts': '#/alerts',
+  'graph-explorer': '#/graph',
+  'tx-search': '#/search',
+  'xai-reasons': '#/xai',
+  'model-telemetry': '#/models',
+  'case-history': '#/history',
+  'audit-settings': '#/settings',
+};
+
+function routeFromHash(): NavRouteId {
+  const hash = window.location.hash.toLowerCase();
+  const entry = (Object.entries(ROUTE_HASH_MAP) as [NavRouteId, string][]).find(
+    ([, path]) => path === hash
+  );
+  return entry ? entry[0] : 'live-mempool';
+}
+
+function mapRole(role: string): InvestigatorProfile['role'] {
+  if (role === 'investigator' || role === 'admin') return 'Lead Investigator';
+  if (role === 'auditor' || role === 'viewer') return 'Read-Only Auditor';
+  return 'AML Analyst';
+}
+
 export default function App(): React.ReactElement {
+  return (
+    <SidebarProvider initialRoute={routeFromHash()} initialSource="deterministic-replay">
+      <AppShell />
+    </SidebarProvider>
+  );
+}
+
+function AppShell(): React.ReactElement {
+  const { isCollapsed, activeRoute, setActiveRoute, dataSource, setDataSource } = useSidebar();
+
   const [authChecking, setAuthChecking] = useState(true);
   const [authUser, setAuthUser] = useState<AuthUser | null>(null);
   const [sessionExpiresAt, setSessionExpiresAt] = useState<number | null>(null);
@@ -50,6 +99,9 @@ export default function App(): React.ReactElement {
 
   const selectedRef = useRef<string | null>(null);
   selectedRef.current = selectedTxid;
+
+  const prevDataSourceRef = useRef<DataSourceMode>(dataSource);
+  const lastTelemetryModeRef = useRef<StreamMode | null>(null);
 
   const showToast = useCallback((msg: string) => {
     setToast(msg);
@@ -89,6 +141,23 @@ export default function App(): React.ReactElement {
       setUnauthorizedHandler(null);
     };
   }, [clearWorkspaceState]);
+
+  // Keep sidebar activeRoute synchronized with URL hash navigation (browser back/forward)
+  useEffect(() => {
+    const onHashChange = () => {
+      setActiveRoute(routeFromHash());
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, [setActiveRoute]);
+
+  // Notify Cytoscape graph to resize smoothly after sidebar collapse/expand or route switches
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      window.dispatchEvent(new Event('resize'));
+    }, 220);
+    return () => window.clearTimeout(timer);
+  }, [isCollapsed, activeRoute]);
 
   // Bootstrap session state via non-401 probe (zero console warnings on initial load)
   useEffect(() => {
@@ -148,7 +217,6 @@ export default function App(): React.ReactElement {
         setTransactions(res.transactions);
         setTelemetry(res.telemetry);
         if (res.transactions.length > 0 && !selectedRef.current) {
-          // Focus on richest multi-hop high-risk transaction immediately for dramatic forensic graph view
           const highTxs = res.transactions.filter((t) => t.severity === 'HIGH');
           const preferred =
             highTxs.sort((a, b) => (b.vin_count + b.vout_count) - (a.vin_count + a.vout_count))[0] ??
@@ -261,7 +329,117 @@ export default function App(): React.ReactElement {
     };
   }, [authUser, selectedTxid, hops]);
 
+  const handleModeSwitch = useCallback(
+    async (mode: StreamMode, customNotice?: string) => {
+      if (telemetry?.mode === mode) {
+        if (customNotice) showToast(customNotice);
+        return;
+      }
+      setModeLoading(true);
+      try {
+        const res = await switchStreamMode(mode);
+        setTelemetry(res.telemetry);
+        lastTelemetryModeRef.current = res.mode;
+        const nextSource: DataSourceMode =
+          res.mode === 'replay'
+            ? 'deterministic-replay'
+            : res.telemetry.kafka_transport === 'kafka'
+              ? 'zmq-kafka'
+              : 'public-api';
+        prevDataSourceRef.current = nextSource;
+        setDataSource(nextSource);
+        showToast(
+          customNotice ??
+            (mode === 'live'
+              ? 'Switched to Live Mempool.space read-only telemetry (with offline fallback).'
+              : 'Switched to Deterministic Replay Mode.')
+        );
+      } catch {
+        showToast('Unable to switch stream mode.');
+      } finally {
+        setModeLoading(false);
+      }
+    },
+    [telemetry?.mode, setDataSource, showToast]
+  );
+
+  // Sync Sidebar dataSource dropdown changes to the backend ingestion mode
+  useEffect(() => {
+    if (!authUser || !telemetry) return;
+    if (prevDataSourceRef.current === dataSource) return;
+    prevDataSourceRef.current = dataSource;
+
+    const desiredMode: StreamMode = dataSource === 'deterministic-replay' ? 'replay' : 'live';
+    if (desiredMode === telemetry.mode) {
+      if (dataSource === 'zmq-kafka' && telemetry.kafka_transport !== 'kafka') {
+        showToast('Kafka broker offline — using Mempool.space live feed with in-memory bus fallback.');
+      }
+      return;
+    }
+
+    const notice =
+      dataSource === 'zmq-kafka' && telemetry.kafka_transport !== 'kafka'
+        ? 'Switched to Live mode (Kafka offline — in-memory event bus fallback active).'
+        : dataSource === 'public-api'
+          ? 'Switched to Public Mempool API (Mempool.space read-only telemetry).'
+          : 'Switched to Deterministic Replay Mode.';
+    void handleModeSwitch(desiredMode, notice);
+  }, [authUser, dataSource, telemetry, handleModeSwitch, showToast]);
+
+  // Keep Sidebar dataSource aligned with initial/remote telemetry mode changes
+  useEffect(() => {
+    if (!telemetry) return;
+    if (lastTelemetryModeRef.current === telemetry.mode) return;
+    lastTelemetryModeRef.current = telemetry.mode;
+    const synced: DataSourceMode =
+      telemetry.mode === 'replay'
+        ? 'deterministic-replay'
+        : telemetry.kafka_transport === 'kafka'
+          ? 'zmq-kafka'
+          : 'public-api';
+    prevDataSourceRef.current = synced;
+    setDataSource(synced);
+  }, [telemetry, setDataSource]);
+
   const selectedTx = transactions.find((t) => t.txid === selectedTxid) ?? null;
+
+  const alertTransactions = useMemo(
+    () => transactions.filter((t) => t.severity === 'HIGH' || t.severity === 'MEDIUM'),
+    [transactions]
+  );
+
+  const sidebarTelemetry: StreamTelemetry = useMemo(() => {
+    const status: StreamTelemetry['status'] = !wsConnected
+      ? 'disconnected'
+      : telemetry?.mode === 'replay'
+        ? 'replaying'
+        : telemetry?.live_connected
+          ? 'connected'
+          : 'degraded';
+
+    return {
+      source: dataSource,
+      status,
+      txPerSecond: telemetry?.tps ?? 0,
+      kafkaLagMs: Math.round(telemetry?.avg_latency_ms ?? 0),
+    };
+  }, [wsConnected, telemetry?.mode, telemetry?.live_connected, telemetry?.tps, telemetry?.avg_latency_ms, dataSource]);
+
+  const investigator: InvestigatorProfile = useMemo(
+    () => ({
+      name: authUser?.display_name ?? 'Analyst',
+      role: mapRole(authUser?.role ?? 'investigator'),
+      nodeId: (authUser?.username ?? 'NODE-01').toUpperCase(),
+    }),
+    [authUser]
+  );
+
+  const handleNavigate = useCallback((route: NavRouteId) => {
+    const targetHash = ROUTE_HASH_MAP[route];
+    if (window.location.hash !== targetHash) {
+      window.location.hash = targetHash;
+    }
+  }, []);
 
   const handleTriggerBurst = async () => {
     setBurstLoading(true);
@@ -277,24 +455,6 @@ export default function App(): React.ReactElement {
       showToast('Failed to trigger replay burst. Verify backend connection.');
     } finally {
       setBurstLoading(false);
-    }
-  };
-
-  const handleModeSwitch = async (mode: StreamMode) => {
-    if (telemetry?.mode === mode) return;
-    setModeLoading(true);
-    try {
-      const res = await switchStreamMode(mode);
-      setTelemetry(res.telemetry);
-      showToast(
-        mode === 'live'
-          ? 'Switched to Live Mempool.space read-only telemetry (with offline fallback).'
-          : 'Switched to Deterministic Replay Mode.'
-      );
-    } catch {
-      showToast('Unable to switch stream mode.');
-    } finally {
-      setModeLoading(false);
     }
   };
 
@@ -332,9 +492,14 @@ export default function App(): React.ReactElement {
 
   if (authChecking) {
     return (
-      <div className="cyber-grid-bg flex min-h-screen flex-col items-center justify-center gap-3 bg-[#090D16] text-slate-300">
-        <Loader2 className="h-6 w-6 animate-spin text-cyan-400" />
-        <span className="font-mono text-xs text-slate-400">Verifying MempoolSentinel session…</span>
+      <div className="app-bg-login flex min-h-screen flex-col items-center justify-center gap-3 text-slate-300">
+        <img
+          src="/assets/logo.png"
+          alt="BitSentinel"
+          className="h-14 w-14 rounded-full object-contain drop-shadow-[0_0_20px_rgba(245,158,11,0.3)]"
+        />
+        <Loader2 className="h-5 w-5 animate-spin text-cyan-400" />
+        <span className="font-mono text-xs text-slate-300">Verifying MempoolSentinel v4.2 session…</span>
       </div>
     );
   }
@@ -349,69 +514,256 @@ export default function App(): React.ReactElement {
     );
   }
 
+  const renderWorkspace = () => {
+    switch (activeRoute) {
+      case 'high-risk-alerts':
+        return (
+          <div className="grid grid-cols-1 gap-3 p-3 lg:h-full lg:min-h-0 lg:grid-cols-12 lg:overflow-hidden">
+            <div className="min-h-[340px] overflow-hidden lg:col-span-4 lg:h-full lg:min-h-0">
+              <LiveTransactionFeed
+                transactions={alertTransactions}
+                selectedTxid={selectedTxid}
+                onSelect={(tx) => setSelectedTxid(tx.txid)}
+                searchQuery={searchQuery}
+                wsConnected={wsConnected}
+              />
+            </div>
+            <div className="min-h-[420px] overflow-hidden lg:col-span-4 lg:h-full lg:min-h-0">
+              <GraphExplorer
+                graph={graph}
+                loading={graphLoading}
+                hops={hops}
+                onHopsChange={setHops}
+                onSelectTxid={handlePivotTxid}
+              />
+            </div>
+            <div className="min-h-[420px] overflow-hidden lg:col-span-4 lg:h-full lg:min-h-0">
+              <XaiDrawer
+                transaction={selectedTx}
+                onAction={handleAnalystAction}
+                actionPending={actionPending}
+              />
+            </div>
+          </div>
+        );
+
+      case 'graph-explorer':
+        return (
+          <div className="grid grid-cols-1 gap-3 p-3 lg:h-full lg:min-h-0 lg:grid-cols-12 lg:overflow-hidden">
+            <div className="min-h-[480px] overflow-hidden lg:col-span-8 lg:h-full lg:min-h-0">
+              <GraphExplorer
+                graph={graph}
+                loading={graphLoading}
+                hops={hops}
+                onHopsChange={setHops}
+                onSelectTxid={handlePivotTxid}
+              />
+            </div>
+            <div className="min-h-[420px] overflow-hidden lg:col-span-4 lg:h-full lg:min-h-0">
+              <XaiDrawer
+                transaction={selectedTx}
+                onAction={handleAnalystAction}
+                actionPending={actionPending}
+              />
+            </div>
+          </div>
+        );
+
+      case 'tx-search':
+        return (
+          <div className="flex flex-col gap-3 p-3 lg:h-full lg:min-h-0 lg:overflow-hidden">
+            <div className="shrink-0 rounded-xl border border-[#1F2937] bg-[#111827] p-3">
+              <label
+                htmlFor="route-tx-search"
+                className="mb-1.5 flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-300"
+              >
+                <Search className="h-3.5 w-3.5 text-cyan-400" />
+                Tx / Address Drill-Down Filter
+              </label>
+              <input
+                id="route-tx-search"
+                type="text"
+                autoFocus
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Paste txid prefix, bc1q address, or XAI reason code (e.g. Graph anomaly)…"
+                className="w-full rounded-lg border border-[#1F2937] bg-[#0B111E] px-3 py-2 font-mono text-xs text-slate-100 placeholder-slate-500 focus:border-cyan-500/60 focus:outline-none focus:ring-1 focus:ring-cyan-500/30"
+              />
+            </div>
+            <div className="grid flex-1 grid-cols-1 gap-3 lg:min-h-0 lg:grid-cols-12 lg:overflow-hidden">
+              <div className="min-h-[320px] overflow-hidden lg:col-span-3 lg:h-full lg:min-h-0">
+                <LiveTransactionFeed
+                  transactions={transactions}
+                  selectedTxid={selectedTxid}
+                  onSelect={(tx) => setSelectedTxid(tx.txid)}
+                  searchQuery={searchQuery}
+                  wsConnected={wsConnected}
+                />
+              </div>
+              <div className="min-h-[420px] overflow-hidden lg:col-span-6 lg:h-full lg:min-h-0">
+                <GraphExplorer
+                  graph={graph}
+                  loading={graphLoading}
+                  hops={hops}
+                  onHopsChange={setHops}
+                  onSelectTxid={handlePivotTxid}
+                />
+              </div>
+              <div className="min-h-[420px] overflow-hidden lg:col-span-3 lg:h-full lg:min-h-0">
+                <XaiDrawer
+                  transaction={selectedTx}
+                  onAction={handleAnalystAction}
+                  actionPending={actionPending}
+                />
+              </div>
+            </div>
+          </div>
+        );
+
+      case 'xai-reasons':
+        return (
+          <div className="flex flex-col gap-3 p-3 lg:h-full lg:min-h-0 lg:overflow-hidden">
+            <div className="shrink-0">
+              <XaiReasonsSummary
+                transactions={transactions}
+                onFilterReason={(code) => setSearchQuery(code)}
+              />
+            </div>
+            <div className="grid flex-1 grid-cols-1 gap-3 lg:min-h-0 lg:grid-cols-12 lg:overflow-hidden">
+              <div className="min-h-[320px] overflow-hidden lg:col-span-6 lg:h-full lg:min-h-0">
+                <LiveTransactionFeed
+                  transactions={transactions}
+                  selectedTxid={selectedTxid}
+                  onSelect={(tx) => setSelectedTxid(tx.txid)}
+                  searchQuery={searchQuery}
+                  wsConnected={wsConnected}
+                />
+              </div>
+              <div className="min-h-[420px] overflow-hidden lg:col-span-6 lg:h-full lg:min-h-0">
+                <XaiDrawer
+                  transaction={selectedTx}
+                  onAction={handleAnalystAction}
+                  actionPending={actionPending}
+                />
+              </div>
+            </div>
+          </div>
+        );
+
+      case 'model-telemetry':
+        return <ModelTelemetryView telemetry={telemetry} />;
+
+      case 'case-history':
+        return (
+          <div className="grid grid-cols-1 gap-3 p-3 lg:h-full lg:min-h-0 lg:grid-cols-12 lg:overflow-hidden">
+            <div className="min-h-[320px] overflow-hidden lg:col-span-7 lg:h-full lg:min-h-0">
+              <CaseHistoryView
+                transactions={transactions}
+                onSelectTx={(tx) => setSelectedTxid(tx.txid)}
+              />
+            </div>
+            <div className="min-h-[420px] overflow-hidden lg:col-span-5 lg:h-full lg:min-h-0">
+              <XaiDrawer
+                transaction={selectedTx}
+                onAction={handleAnalystAction}
+                actionPending={actionPending}
+              />
+            </div>
+          </div>
+        );
+
+      case 'audit-settings':
+        return (
+          <AuditSettingsView
+            user={authUser}
+            sessionExpiresAt={sessionExpiresAt}
+            telemetry={telemetry}
+            transactions={transactions}
+          />
+        );
+
+      case 'live-mempool':
+      default:
+        return (
+          <div className="grid grid-cols-1 gap-3 p-3 lg:h-full lg:min-h-0 lg:grid-cols-12 lg:overflow-hidden">
+            <div className="min-h-[320px] overflow-hidden lg:col-span-3 lg:h-full lg:min-h-0">
+              <LiveTransactionFeed
+                transactions={transactions}
+                selectedTxid={selectedTxid}
+                onSelect={(tx) => setSelectedTxid(tx.txid)}
+                searchQuery={searchQuery}
+                wsConnected={wsConnected}
+              />
+            </div>
+
+            <div className="min-h-[420px] overflow-hidden lg:col-span-6 lg:h-full lg:min-h-0">
+              <GraphExplorer
+                graph={graph}
+                loading={graphLoading}
+                hops={hops}
+                onHopsChange={setHops}
+                onSelectTxid={handlePivotTxid}
+              />
+            </div>
+
+            <div className="min-h-[420px] overflow-hidden lg:col-span-3 lg:h-full lg:min-h-0">
+              <XaiDrawer
+                transaction={selectedTx}
+                onAction={handleAnalystAction}
+                actionPending={actionPending}
+              />
+            </div>
+          </div>
+        );
+    }
+  };
+
   return (
-    <div className="flex min-h-screen lg:h-screen flex-col bg-[#090D16] text-slate-100 lg:overflow-hidden">
-      <TopTelemetryBar
-        telemetry={telemetry}
-        wsConnected={wsConnected}
-        searchQuery={searchQuery}
-        onSearchChange={setSearchQuery}
-        onModeSwitch={handleModeSwitch}
-        onTriggerBurst={handleTriggerBurst}
-        burstLoading={burstLoading}
-        modeLoading={modeLoading}
-        user={authUser}
-        sessionExpiresAt={sessionExpiresAt}
-        onLogout={handleLogout}
-        logoutPending={logoutPending}
+    <div className="flex h-screen flex-col lg:flex-row bg-[#0B0F19] text-slate-100 overflow-hidden">
+      <Sidebar
+        telemetry={sidebarTelemetry}
+        highRiskAlertCount={telemetry?.high_risk_count ?? 0}
+        investigator={investigator}
+        onNavigate={handleNavigate}
       />
 
-      {/* Main 3-Column Cyber-Forensic Workspace */}
-      <main className="lg:min-h-0 flex-1 grid grid-cols-1 lg:grid-cols-12 gap-3 p-3 lg:overflow-hidden">
-        <div className="lg:col-span-3 min-h-[320px] lg:min-h-0 lg:h-full overflow-hidden">
-          <LiveTransactionFeed
-            transactions={transactions}
-            selectedTxid={selectedTxid}
-            onSelect={(tx) => setSelectedTxid(tx.txid)}
-            searchQuery={searchQuery}
-            wsConnected={wsConnected}
-          />
-        </div>
+      <div className="app-bg-circuit flex min-w-0 min-h-0 flex-1 flex-col overflow-hidden">
+        <TopTelemetryBar
+          telemetry={telemetry}
+          wsConnected={wsConnected}
+          searchQuery={searchQuery}
+          onSearchChange={setSearchQuery}
+          onModeSwitch={(mode) => void handleModeSwitch(mode)}
+          onTriggerBurst={handleTriggerBurst}
+          burstLoading={burstLoading}
+          modeLoading={modeLoading}
+          user={authUser}
+          sessionExpiresAt={sessionExpiresAt}
+          onLogout={handleLogout}
+          logoutPending={logoutPending}
+        />
 
-        <div className="lg:col-span-6 min-h-[420px] lg:min-h-0 lg:h-full overflow-hidden">
-          <GraphExplorer
-            graph={graph}
-            loading={graphLoading}
-            hops={hops}
-            onHopsChange={setHops}
-            onSelectTxid={handlePivotTxid}
-          />
-        </div>
+        {/* Independently scrollable workspace container */}
+        <main className="flex-1 min-h-0 overflow-y-auto">
+          {renderWorkspace()}
+        </main>
 
-        <div className="lg:col-span-3 min-h-[420px] lg:min-h-0 lg:h-full overflow-hidden">
-          <XaiDrawer
-            transaction={selectedTx}
-            onAction={handleAnalystAction}
-            actionPending={actionPending}
-          />
-        </div>
-      </main>
-
-      {/* Subtle Telemetry Footer */}
-      <footer className="shrink-0 flex flex-wrap items-center justify-between gap-2 border-t border-[#1F2937] bg-[#0B111E] px-4 py-1.5 text-[10px] text-slate-500">
-        <div className="flex items-center gap-2">
-          <Shield className="h-3 w-3 text-cyan-500/80" />
-          <span>
-            External, read-only mempool analytics layer — Bitcoin consensus remains unchanged. Scores represent advisory intelligence for human review.
-          </span>
-        </div>
-        <div className="flex items-center gap-3 font-mono">
-          <span>Version: <span className="text-cyan-300">v2.4.0</span></span>
-          <span>Bus: <span className="text-slate-300">{telemetry?.kafka_transport ?? 'init'}</span></span>
-          <span>Graph: <span className="text-slate-300">{telemetry?.graph_backend ?? 'init'}</span></span>
-          <span>Scored: <span className="text-cyan-400">{telemetry?.total_scored ?? 0}</span></span>
-        </div>
-      </footer>
+        {/* Subtle Telemetry Footer */}
+        <footer className="shrink-0 flex flex-wrap items-center justify-between gap-2 border-t border-[#1F2937] bg-[#0B111E] px-4 py-1.5 text-[10px] text-slate-500">
+          <div className="flex items-center gap-2">
+            <Shield className="h-3 w-3 text-cyan-500/80" />
+            <span>
+              External, read-only mempool analytics layer — Bitcoin consensus remains unchanged. Scores represent advisory intelligence for human review.
+            </span>
+          </div>
+          <div className="flex items-center gap-3 font-mono">
+            <span>Version: <span className="text-cyan-300">v4.2.0</span></span>
+            <span>Bus: <span className="text-slate-300">{telemetry?.kafka_transport ?? 'init'}</span></span>
+            <span>Graph: <span className="text-slate-300">{telemetry?.graph_backend ?? 'init'}</span></span>
+            <span>Scored: <span className="text-cyan-400">{telemetry?.total_scored ?? 0}</span></span>
+          </div>
+        </footer>
+      </div>
 
       {/* Toast Notification */}
       {toast && (

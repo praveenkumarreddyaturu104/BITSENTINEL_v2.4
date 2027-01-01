@@ -291,7 +291,7 @@ def create_app(
     app = FastAPI(
         title="MempoolSentinel API",
         description="Read-only AI-based Bitcoin mempool surveillance and explainable forensic engine.",
-        version="2.4.0",
+        version="4.2.0",
         lifespan=lifespan,
     )
     app.state.sentinel = state
@@ -339,7 +339,7 @@ def create_app(
             graph_backend=state.graph_store.backend_kind,
             models_loaded=state.ml_engine.loaded,
             processed_transactions=state.consumer.processed_count,
-            version="2.4.0",
+            version="4.2.0",
         )
 
     @app.get("/api/auth/session", response_model=SessionStatusResponse)

@@ -88,26 +88,24 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   };
 
   return (
-    <div className="cyber-grid-bg relative flex min-h-screen flex-col justify-between overflow-x-hidden text-slate-100">
+    <div className="app-bg-login relative flex min-h-screen flex-col justify-between overflow-x-hidden text-slate-100">
       {/* Subtle ambient cyan radial glow */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 overflow-hidden"
       >
         <div className="absolute -left-32 -top-32 h-96 w-96 rounded-full bg-cyan-500/8 blur-3xl" />
-        <div className="absolute -bottom-32 right-0 h-96 w-96 rounded-full bg-cyan-500/6 blur-3xl" />
+        <div className="absolute -bottom-32 right-0 h-96 w-96 rounded-full bg-amber-500/6 blur-3xl" />
       </div>
 
       {/* Minimal Top Bar */}
-      <header className="relative z-10 flex items-center justify-between border-b border-[#1F2937]/80 bg-[#0B111E]/85 px-6 py-3 backdrop-blur-md">
+      <header className="relative z-10 flex items-center justify-between border-b border-[#1F2937]/80 bg-[#0B111E]/75 px-6 py-3 backdrop-blur-md">
         <div className="flex items-center gap-2.5">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-cyan-500/40 bg-cyan-500/10 shadow-[0_0_20px_rgba(6,182,212,0.18)]">
-            <svg viewBox="0 0 24 24" className="h-4 w-4 text-cyan-400" fill="none" stroke="currentColor" strokeWidth="1.9">
-              <path d="M12 2L4 6v6c0 5.1 3.4 9.5 8 10.5 4.6-1 8-5.4 8-10.5V6l-8-4z" />
-              <circle cx="12" cy="11" r="2.2" fill="currentColor" stroke="none" />
-              <path d="M8.5 14.5l2-2M15.5 14.5l-2-2M12 6.5v2.3" strokeLinecap="round" />
-            </svg>
-          </div>
+          <img
+            src="/assets/logo.png"
+            alt="BitSentinel Mempool Surveillance logo"
+            className="h-9 w-9 rounded-full object-contain shadow-[0_0_20px_rgba(245,158,11,0.22)]"
+          />
           <span
             className="text-sm font-bold tracking-tight text-slate-100"
             style={{ fontFamily: 'var(--font-display)' }}
@@ -115,7 +113,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             Mempool<span className="text-cyan-400">Sentinel</span>
           </span>
           <span className="rounded border border-slate-700/90 bg-slate-800/70 px-1.5 py-0.5 font-mono text-[9.5px] font-semibold text-cyan-300">
-            v{health ? health.version : '2.4.0'}
+            v{health ? health.version : '4.2.0'}
           </span>
           <span className="hidden sm:inline-flex items-center gap-1 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-2 py-0.5 text-[9.5px] font-medium uppercase tracking-wider text-cyan-300">
             <ShieldCheck className="h-3 w-3" />
@@ -147,11 +145,18 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       <main className="relative z-10 mx-auto flex w-full max-w-5xl flex-1 items-center px-4 py-8 sm:px-6 lg:px-8">
         <div className="grid w-full grid-cols-1 gap-6 lg:grid-cols-12 lg:items-stretch">
           {/* Left Panel: Telemetry & Architecture Brief */}
-          <section className="flex flex-col justify-between rounded-2xl border border-[#1F2937] bg-[#0B111E]/90 p-6 sm:p-8 lg:col-span-7 backdrop-blur-md">
+          <section className="app-bg-hex relative flex flex-col justify-between overflow-hidden rounded-2xl border border-[#1F2937]/90 p-6 sm:p-8 lg:col-span-7 backdrop-blur-md shadow-[0_20px_60px_rgba(0,0,0,0.45)]">
             <div>
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-cyan-300">
-                <Lock className="h-3 w-3" />
-                Authorized Investigator Console
+              <div className="flex flex-wrap items-center gap-3">
+                <img
+                  src="/assets/logo.png"
+                  alt="BitSentinel emblem"
+                  className="h-14 w-14 shrink-0 rounded-full object-contain drop-shadow-[0_0_18px_rgba(245,158,11,0.3)]"
+                />
+                <div className="inline-flex items-center gap-1.5 rounded-full border border-cyan-500/35 bg-cyan-500/12 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-cyan-300">
+                  <Lock className="h-3 w-3" />
+                  Authorized Investigator Console
+                </div>
               </div>
 
               <h1
@@ -212,7 +217,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           </section>
 
           {/* Right Panel: Sign-In Form Card */}
-          <section className="flex flex-col justify-center rounded-2xl border border-[#1F2937] bg-[#111827]/95 p-6 sm:p-8 shadow-[0_20px_60px_rgba(0,0,0,0.45)] lg:col-span-5">
+          <section className="flex flex-col justify-center rounded-2xl border border-[#1F2937]/90 bg-[#0D1322]/90 backdrop-blur-xl p-6 sm:p-8 shadow-[0_20px_60px_rgba(0,0,0,0.55)] lg:col-span-5">
             <div className="mb-6">
               <h2
                 className="text-xl font-bold tracking-tight text-slate-100"
@@ -366,7 +371,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           </span>
         </div>
         <span className="font-mono text-slate-400">
-          MempoolSentinel v{health ? health.version : '2.4.0'}
+          MempoolSentinel v{health ? health.version : '4.2.0'}
         </span>
       </footer>
     </div>
