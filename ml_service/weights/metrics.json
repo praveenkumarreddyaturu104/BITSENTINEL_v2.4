@@ -1,0 +1,86 @@
+{
+  "data_source": "synthetic_elliptic_schema",
+  "schema": {
+    "total_features": 166,
+    "local_features": 94,
+    "aggregated_features": 72,
+    "live_projection_features": [
+      "total_value_btc",
+      "fee_sats",
+      "fee_rate_sat_vb",
+      "vin_count",
+      "vout_count",
+      "vsize_vb",
+      "output_entropy",
+      "fee_to_value_ratio",
+      "address_degree",
+      "neighborhood_density",
+      "transaction_depth",
+      "fan_out_in_ratio",
+      "unique_neighbor_ratio",
+      "inter_arrival_sec",
+      "burst_intensity",
+      "value_velocity_btc_min"
+    ],
+    "temporal_sequence_features": [
+      "inter_arrival_sec",
+      "burst_intensity",
+      "value_velocity_btc_min",
+      "transaction_depth"
+    ],
+    "sequence_length": 8
+  },
+  "split": {
+    "method": "temporal_time_step_split",
+    "cutoff_time_step": 35,
+    "train_nodes": 1715,
+    "test_nodes": 685,
+    "total_edges": 4412
+  },
+  "models": {
+    "graphsage": {
+      "precision": 0.9836,
+      "recall": 1.0,
+      "f1": 0.9917,
+      "roc_auc": 1.0,
+      "false_positive_rate": 0.0016,
+      "tp": 60,
+      "fp": 1,
+      "tn": 624,
+      "fn": 0
+    },
+    "isolation_forest": {
+      "precision": 0.94,
+      "recall": 0.7833,
+      "f1": 0.8545,
+      "roc_auc": 0.9963,
+      "false_positive_rate": 0.0048,
+      "tp": 47,
+      "fp": 3,
+      "tn": 622,
+      "fn": 13
+    },
+    "lstm": {
+      "precision": 1.0,
+      "recall": 0.65,
+      "f1": 0.7879,
+      "roc_auc": 0.8258,
+      "false_positive_rate": 0.0,
+      "tp": 39,
+      "fp": 0,
+      "tn": 625,
+      "fn": 21
+    },
+    "ensemble": {
+      "precision": 0.9836,
+      "recall": 1.0,
+      "f1": 0.9917,
+      "roc_auc": 1.0,
+      "false_positive_rate": 0.0016,
+      "tp": 60,
+      "fp": 1,
+      "tn": 624,
+      "fn": 0
+    }
+  }
+}

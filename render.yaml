@@ -1,0 +1,45 @@
+services:
+  - type: web
+    name: bitsentinel-mempool
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: SERVE_FRONTEND
+        value: "true"
+      - key: KAFKA_ENABLED
+        value: "false"
+      - key: NEO4J_ENABLED
+        value: "false"
+      - key: MEMPOOL_MODE
+        value: "replay"
+      - key: REPLAY_INTERVAL_SECONDS
+        value: "2.2"
+      - key: READ_ONLY_TELEMETRY
+        value: "true"
+      - key: CORS_ORIGINS
+        value: ""
+      - key: AUTH_DB_PATH
+        value: "/app/backend/data/auth.db"
+      - key: AUTH_SECRET_KEY
+        generateValue: true
+      - key: AUTH_DEMO_USERNAME
+        value: "analyst"
+      - key: AUTH_DEMO_PASSWORD
+        sync: false
+      - key: AUTH_DEMO_DISPLAY_NAME
+        value: "Lead Analyst"
+      - key: AUTH_SHOW_DEMO_HINT
+        value: "true"
+      - key: AUTH_SECURE_COOKIE
+        value: "true"
+    # Optional: uncomment on a paid Render plan to persist auth.db across redeploys
+    # disk:
+    #   name: auth-data
+    #   mountPath: /app/backend/data
+    #   sizeGB: 1

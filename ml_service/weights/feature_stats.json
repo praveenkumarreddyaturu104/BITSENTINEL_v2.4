@@ -1,0 +1,75 @@
+{
+  "feature_names": [
+    "total_value_btc",
+    "fee_sats",
+    "fee_rate_sat_vb",
+    "vin_count",
+    "vout_count",
+    "vsize_vb",
+    "output_entropy",
+    "fee_to_value_ratio",
+    "address_degree",
+    "neighborhood_density",
+    "transaction_depth",
+    "fan_out_in_ratio",
+    "unique_neighbor_ratio",
+    "inter_arrival_sec",
+    "burst_intensity",
+    "value_velocity_btc_min"
+  ],
+  "temporal_feature_indices": [
+    13,
+    14,
+    15,
+    10
+  ],
+  "means": [
+    0.571471,
+    20390.186052,
+    51.999399,
+    2.401749,
+    3.025073,
+    276.432472,
+    0.228241,
+    0.002945,
+    4.542128,
+    0.283712,
+    0.795335,
+    1.274228,
+    0.864612,
+    5.684758,
+    1.598488,
+    4.984772
+  ],
+  "stds": [
+    1.911635,
+    52573.768638,
+    82.424748,
+    1.56048,
+    2.202559,
+    204.639119,
+    0.272218,
+    0.012205,
+    2.94613,
+    0.162738,
+    1.381925,
+    0.716615,
+    0.102009,
+    7.957437,
+    1.990808,
+    11.29349
+  ],
+  "iso_dec_low": -0.23549,
+  "iso_dec_high": 0.14499,
+  "temperature": 0.8,
+  "fusion_weights": {
+    "graphsage": 0.42,
+    "isolation_forest": 0.3,
+    "lstm": 0.28
+  },
+  "thresholds": {
+    "medium": 50.0,
+    "high": 72.0,
+    "detector_flag": 62.0
+  }
+}

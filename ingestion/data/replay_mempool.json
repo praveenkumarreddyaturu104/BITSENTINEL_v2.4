@@ -1,0 +1,5569 @@
+[
+  {
+    "txid": "e70c82759c6018f1a3790469312f28dd2bef3a394cda25511b9765647add2641",
+    "version": 2,
+    "locktime": 0,
+    "size": 236,
+    "weight": 700,
+    "vsize": 175,
+    "fee": 2657,
+    "timestamp_offset": 2.933,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "b86b5656e30b3c9048e39483684a35bb5f5445ef0174cd38eed252580ac9bee3",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qwgg0r0fwrgu5njml2g3ddfjh6j9e02rk",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 10977801
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "342eESKS1AcxSwKLN9FN7JMmJr252VQLk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 8283108
+      },
+      {
+        "scriptpubkey_address": "bc1qps3a6qa7qspcurdnauvjhgfcvn2cg0kk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2692036
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "c8299d1535be60e5a18905fba53b8e178769939775864b4e71f8d91538bb5f4d",
+    "version": 2,
+    "locktime": 0,
+    "size": 261,
+    "weight": 776,
+    "vsize": 194,
+    "fee": 2047,
+    "timestamp_offset": 6.781,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "e30d59646ce68d87a2d81121d744c8f9b7baa478158d773f1042cc1de4da0b45",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qes2qznqkhrcy29nvvc7e446qje5hpwgt",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 2117825
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3q4ZHW5ux9CyMMGP3ooYARNTvGvBdaUPd",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1100469
+      },
+      {
+        "scriptpubkey_address": "bc1qgkg2wxq3l5d5xm9nwq9dj60mkhe5cr8n",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1015309
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "1357967e8b8ced587205ef541cc6a429e8fa697e7cefb42c3decd73a3077d793",
+    "version": 2,
+    "locktime": 0,
+    "size": 206,
+    "weight": 612,
+    "vsize": 153,
+    "fee": 3093,
+    "timestamp_offset": 9.163,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "9493bc46481c8b4650449d0d708e83f73c0bdeb40718cb454991ccf560aa0e33",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qnlnsmsq9nq5vchptqahyn37387fw4amd",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 669610
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "39YRxk4wXnpX9mMqnjF69gQH5AA1KapJp",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 264189
+      },
+      {
+        "scriptpubkey_address": "bc1qscmmxcy9dva6s3z4xpnjlnjx87vau6xk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 402328
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "3d9a001b3093c1f85efe0834c9362019aed622a4375deb3f6e54a609069d58cc",
+    "version": 2,
+    "locktime": 0,
+    "size": 233,
+    "weight": 692,
+    "vsize": 173,
+    "fee": 2336,
+    "timestamp_offset": 11.932,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "6ce0c4dc27c164ff86545f4844995e7210f58f4aa4339381d166c5ac46ce4c62",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qtsvvz9473snqvv9u6sf66e5xrq49p085",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4864226
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qz75qnh6uetk4hufdnvw7l5acd9rhzm9f",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3663745
+      },
+      {
+        "scriptpubkey_address": "bc1qvtt97xcu57p4jv9psa383faktm8ygngh",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1198145
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "e625a6b6abb69d6abc3ef411a9122180999cc8fcbdcc7f201e936eb4c929a7c4",
+    "version": 2,
+    "locktime": 0,
+    "size": 253,
+    "weight": 752,
+    "vsize": 188,
+    "fee": 1879,
+    "timestamp_offset": 14.973,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "c9ba76cb752e0c5a94bd0123552f4680adaea5f014e26eee611345c07519a507",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q2ah9nth5k52cnk5uaym9p3hrl9mckltp",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4358603
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3ZkR6BpKPQkSjF6JyDMA4QMLiszFMc8gL",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1696508
+      },
+      {
+        "scriptpubkey_address": "bc1q4mt5mjqjsynag86nvjsz2gknnankj3rr",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2660216
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "f87cd1fdd163d54d7eeeae863e98cebbd38f859f7e5bf427ddaf6089493dc592",
+    "version": 2,
+    "locktime": 0,
+    "size": 251,
+    "weight": 744,
+    "vsize": 186,
+    "fee": 3328,
+    "timestamp_offset": 19.012,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "70db6071d92056ffb433740c8bdb60fbab0b3dd08cd48a03a007f925b5b988c3",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q0zuwsrth2y08rjd7w9syeg95584q44ae",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 3994854
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qg4qrng69lr72pdtdejhmc6hsa67l9l2m",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2549292
+      },
+      {
+        "scriptpubkey_address": "bc1q6zugjhkq4lgg65zcgmhtq04l7j72x88f",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1442234
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "37b6f2f6217d3caf2aa1668f7e36513185ceb3b8a04759828943c0a2ba029b31",
+    "version": 2,
+    "locktime": 0,
+    "size": 321,
+    "weight": 952,
+    "vsize": 238,
+    "fee": 4422,
+    "timestamp_offset": 21.0,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "a598181bf439c953a57a697c3214d666aef59a9e222479fe1578933dacd4535b",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qxsn7vz8262yt7ntc8grsnhlg2hzhyqts",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 2591057
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3gYkFwNdFPd93ocw2V5yjcwhFbkPfZGLA",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1279592
+      },
+      {
+        "scriptpubkey_address": "bc1qkgdftj272pnq7gma6jmfsndq5uv6vqh3",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1307043
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "e4253be81c87daec9ca5143507e8271dd0771538470ceddc8df86da298433aeb",
+    "version": 2,
+    "locktime": 0,
+    "size": 253,
+    "weight": 752,
+    "vsize": 188,
+    "fee": 4110,
+    "timestamp_offset": 25.109,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "4ebcf1358e254bdfc89419b1675162cdac0aa440e755f518648d7ec7dfc64920",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qwkm4dvqjch95ztxlgp3nep7v6p444erk",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 1969583
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qvfg93vp6mnmkxlhpsw7ff7y44z6zmua2",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 961090
+      },
+      {
+        "scriptpubkey_address": "bc1qmluvyvu2qq37hrwsnc5s7k4eceq292r7",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1004383
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "3da3128739794985c238d58277b1b6c8ae3f0594c9df9b3bdd37d64ee83a56b4",
+    "version": 2,
+    "locktime": 0,
+    "size": 249,
+    "weight": 740,
+    "vsize": 185,
+    "fee": 1961,
+    "timestamp_offset": 29.161,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "da39bcac961d51894d40cd3ad80d27c55e8e807c5cfa740eda389ac435447a02",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qvfg93vp6mnmkxlhpsw7ff7y44z6zmua2",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 11603133
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "38XP66xvxYZvQ8Gwb1w2W23N1Ji9tKP6j",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 5275673
+      },
+      {
+        "scriptpubkey_address": "bc1qjpcktendlykspqqh4hlxj2dl5nzkxxvg",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 6325499
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "146583c8c0146d992d8ce8984813ac06f62002ae1eedb7bdc9e562526290f56f",
+    "version": 2,
+    "locktime": 0,
+    "size": 201,
+    "weight": 596,
+    "vsize": 149,
+    "fee": 2821,
+    "timestamp_offset": 32.856,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "da941cc5624da0798179e0e96f984c1a97ab9ca237ddbc75ce3697ffe6f6f4a4",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qsrrdywynndwuprx7t73gzqh3cuua3d9f",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 9399732
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3vDDXoNEyfoGHERmJWB6S6WvcXZVp9JMP",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 6150893
+      },
+      {
+        "scriptpubkey_address": "bc1q9738l7ww7jxuu833cetwn36chjxf0llh",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3246018
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "7e50da31c2f97013145d039096455bbd0aa0aab6bef403856f5a23cd2dea06e1",
+    "version": 2,
+    "locktime": 0,
+    "size": 268,
+    "weight": 796,
+    "vsize": 199,
+    "fee": 2371,
+    "timestamp_offset": 36.098,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "b25b7ca0833d487891db1edefc4ba899db8fd124606383b7037145677a8fdd49",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qg4qrng69lr72pdtdejhmc6hsa67l9l2m",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 1708591
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qvfg93vp6mnmkxlhpsw7ff7y44z6zmua2",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 920894
+      },
+      {
+        "scriptpubkey_address": "bc1qljgvta4f9klr72ry4jwzfswnnmgc3hz0",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 785326
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "6151b82b59d64076626c49f75a8cab1605454945723566409c1e023ee4ef7094",
+    "version": 2,
+    "locktime": 0,
+    "size": 244,
+    "weight": 724,
+    "vsize": 181,
+    "fee": 2084,
+    "timestamp_offset": 39.756,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "3026812296f0cae59741770201e2382aeb27bf2f6c23150a1136e092a46ab13b",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qz75qnh6uetk4hufdnvw7l5acd9rhzm9f",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 10156820
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qwxfdchpum2v3lxgqqgnu30sudlmntt6s",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 7833626
+      },
+      {
+        "scriptpubkey_address": "bc1qy0xxe8ty7clv7rh7qzr57pw6gg5w3r9h",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2321110
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "9e29c09ab0ecf7dffce5200c473f1520279f39922b806175bf4ebac36ba11170",
+    "version": 2,
+    "locktime": 0,
+    "size": 243,
+    "weight": 720,
+    "vsize": 180,
+    "fee": 3806,
+    "timestamp_offset": 41.707,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "4947029c5f5c934e1d61804238fb200e8d8b00c081482907498ebce7ee832f6b",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qwxfdchpum2v3lxgqqgnu30sudlmntt6s",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 7328673
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3gYkFwNdFPd93ocw2V5yjcwhFbkPfZGLA",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4032942
+      },
+      {
+        "scriptpubkey_address": "bc1qv94rffqr7g7l5mlx3lmll8l5t46p4rzm",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3291925
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "c07cf26e29fe932883caea3191734d81b9f7d427d46b8cd47aa204e03ebfc37c",
+    "version": 2,
+    "locktime": 0,
+    "size": 311,
+    "weight": 924,
+    "vsize": 231,
+    "fee": 5332,
+    "timestamp_offset": 44.077,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "a2dd5e8f6c6e7c1f31aa2bb932e1621e0a9019cf4a9ae715d0dfc6357c4ee6fb",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qhk70zzstjf4vmrxja8msn5r9fqy74dvx",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 783224
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qvfg93vp6mnmkxlhpsw7ff7y44z6zmua2",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 394654
+      },
+      {
+        "scriptpubkey_address": "bc1qmr7e9tsrmnwt4l7xhej98rla9zggvxpf",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 383238
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "36f0a96a3db7c7519d01a971c61d110ae899d46906b40f70d24c4a89f5ea1119",
+    "version": 2,
+    "locktime": 0,
+    "size": 299,
+    "weight": 888,
+    "vsize": 222,
+    "fee": 4918,
+    "timestamp_offset": 47.225,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "bc6247f2a60dde2dd108d6848ba6e187762995db10b56bf5eed50d29e0f7e270",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qtpg2zn8x08tptfgv52ffnu9tvv973pe3",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 749914
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "38XP66xvxYZvQ8Gwb1w2W23N1Ji9tKP6j",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 431669
+      },
+      {
+        "scriptpubkey_address": "bc1q6nwlh74k80vqp0v2nrzd72dqzkf0pzmu",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 313327
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "d075781984e27f0d66af55c9bfa4b0246590aa64a60cc8717df67f8203eedbf9",
+    "version": 2,
+    "locktime": 0,
+    "size": 280,
+    "weight": 832,
+    "vsize": 208,
+    "fee": 4143,
+    "timestamp_offset": 49.402,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "4e85717a8f67169847209380e44b740cc79e0fefe9477a1d960e8eaebc154d13",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qxuh5hjgkceq8zd62gae2wyks7d855dd8",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 1821945
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qxsn7vz8262yt7ntc8grsnhlg2hzhyqts",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 875036
+      },
+      {
+        "scriptpubkey_address": "bc1q280k2gnyhgv892qah5uq34d4ylgnmzhw",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 942766
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "551d9c4cdb52aeae2aa2b01243e7de275c546bc25ef5b20ac4834dad71bb037d",
+    "version": 2,
+    "locktime": 0,
+    "size": 251,
+    "weight": 744,
+    "vsize": 186,
+    "fee": 3224,
+    "timestamp_offset": 52.359,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "c98d61c94135c868207aaed9cc63aef21e713babf1631381ad651343692c09d6",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q7su0zw8m5jf85u2x5pw988fsmfeagq7y",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 3918136
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3q4ZHW5ux9CyMMGP3ooYARNTvGvBdaUPd",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1799529
+      },
+      {
+        "scriptpubkey_address": "bc1q2hpqmqpkwrshwckme8g3xu3rvg9z5fv4",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2115383
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "7a27f54e5733fe8fcccf6bd3f764393778894aa7d111bb05fc13b394ab7a6b01",
+    "version": 2,
+    "locktime": 0,
+    "size": 197,
+    "weight": 584,
+    "vsize": 146,
+    "fee": 1380,
+    "timestamp_offset": 55.534,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Standard SegWit payment with single change output.",
+    "vin": [
+      {
+        "txid": "4c56941c4324f48d4b186866d0c0cc97063046f670437bb08bba5c9f96b2d3d2",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qfatwxacx42mmxy5aafwgn2ukdvaw6lky",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4153402
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3q4ZHW5ux9CyMMGP3ooYARNTvGvBdaUPd",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3240866
+      },
+      {
+        "scriptpubkey_address": "bc1qrgre2jl6a8fa7taw9rlgln8zeejurvwa",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 911156
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "90a96bc94a5768136acee298f374d9c3e6da7b60e4a129134184f756198f9744",
+    "version": 2,
+    "locktime": 0,
+    "size": 1593,
+    "weight": 4720,
+    "vsize": 1180,
+    "fee": 42000,
+    "timestamp_offset": 56.934,
+    "scenario": "mixing_cluster",
+    "label_hint": "high",
+    "description": "Multi-party equal-output structure resembling collaborative mixing.",
+    "vin": [
+      {
+        "txid": "1be881509b505493ff3b14804ba90d715077609cdded3859ec088e76c58eb8d0",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qmkp7qurk2vdcdhwf4c5s9tnmtuescpls",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 5056120
+        }
+      },
+      {
+        "txid": "d16a0eda4425a9b09b9e80df469839df307eb0b716b986ca7757b001bd497586",
+        "vout": 1,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qzwtxt0lekq6zmprrxxr6nmfks9vrpmam",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 5025484
+        }
+      },
+      {
+        "txid": "94d73cfce2b826f6938eb6937a40713644cee1d8f959851742d6b8667b267293",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qyddqmacc07cwen74ta55kyp3pjp253a8",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 5066909
+        }
+      },
+      {
+        "txid": "c7e652f383dac10af176ba5dca55b390495a7d08cef633379137edaeb2a87bab",
+        "vout": 1,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qwf3fyuzsjt4zkg509whmm4perywt7pun",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 5059596
+        }
+      },
+      {
+        "txid": "420775e9e4e0335f2f3e71c5087df9d5bf02657c2a7ee71a8b6c9ab029c1ba27",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q0j9l3sdx5qppc67ls2s90ewetwflgkfk",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 5042666
+        }
+      },
+      {
+        "txid": "333656e5c6e23dc1f9aa041e19ad7c1762744a3d9c7da6e241f57efe2ad99cea",
+        "vout": 1,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qk0ahkxhk4w545erk6xsltwgtrx6zn4y0",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 5054086
+        }
+      },
+      {
+        "txid": "833c11067df1adfec724fc8efe045a0dd1d883a26fb232528ede4747e119112f",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qa025erw0dqjddymlq5vundr84ua8cfz9",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 5019163
+        }
+      },
+      {
+        "txid": "855a01097ccd184495f19fc047504a832792815a200b6c0699cc768d820acc74",
+        "vout": 1,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q43s26j70lxpym0wrrn3zdyxrx4udaz69",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 5040216
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qd20z32cp04s36yquj63j0k3hefxs0lez",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4950000
+      },
+      {
+        "scriptpubkey_address": "bc1qtm3petyzrh9kqjj2q9c24enr0ye6za6a",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4950000
+      },
+      {
+        "scriptpubkey_address": "bc1qkpqsjz4sz6z9znaax93zmsfhq5pc2x7e",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4950000
+      },
+      {
+        "scriptpubkey_address": "bc1qymyzjwm4wev0tdudtdgjac9s70drkjj0",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4950000
+      },
+      {
+        "scriptpubkey_address": "bc1qk45x0hdctvexwsjxzsdkkge3470ytzf8",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4950000
+      },
+      {
+        "scriptpubkey_address": "bc1qjpry8erynjts8uzxq0clwqs4yqjfz4xs",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4950000
+      },
+      {
+        "scriptpubkey_address": "bc1qsxe7e6jmxfwf2xjx8mkazel540q5sec9",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4950000
+      },
+      {
+        "scriptpubkey_address": "bc1qnvdkqzmxutnd5qt08re74jdds44snuvz",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4950000
+      },
+      {
+        "scriptpubkey_address": "bc1q4rzv2keaqzrq536ah6neg80p0xn7ccan",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 360000
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "6541300fb2a7bd24d571c2044c1bf6e18050be9d83785fdc5763a13c96e29a8b",
+    "version": 2,
+    "locktime": 0,
+    "size": 351,
+    "weight": 1040,
+    "vsize": 260,
+    "fee": 8500,
+    "timestamp_offset": 57.494,
+    "scenario": "mixing_cluster",
+    "label_hint": "high",
+    "description": "Secondary unconfirmed hop dispersing equal-denomination output.",
+    "vin": [
+      {
+        "txid": "90a96bc94a5768136acee298f374d9c3e6da7b60e4a129134184f756198f9744",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qd20z32cp04s36yquj63j0k3hefxs0lez",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4950000
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q6l40w9hxkrftu60qfnl82lyftd2qwucr",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2450000
+      },
+      {
+        "scriptpubkey_address": "bc1q0chnrgx9url5x4m2rg769qu4td9ccehe",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2491500
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "d78a31dd5b8eda92ac3d24ae729df8fac1aad66c558d58fdec98133279a651e7",
+    "version": 2,
+    "locktime": 0,
+    "size": 351,
+    "weight": 1040,
+    "vsize": 260,
+    "fee": 9700,
+    "timestamp_offset": 58.392,
+    "scenario": "mixing_cluster",
+    "label_hint": "medium",
+    "description": "Secondary unconfirmed hop dispersing equal-denomination output.",
+    "vin": [
+      {
+        "txid": "90a96bc94a5768136acee298f374d9c3e6da7b60e4a129134184f756198f9744",
+        "vout": 1,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qtm3petyzrh9kqjj2q9c24enr0ye6za6a",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4950000
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qe989d600vgjpjzpajuu9r46klncpcg6h",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2450000
+      },
+      {
+        "scriptpubkey_address": "bc1qcd72pvhpcyuhw7dd7ecmkszch4lc7wx5",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2490300
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "f9976ce2ca94b30e41b940e2d2e5139df4539491b3df91f46ab970d0d9f784b8",
+    "version": 2,
+    "locktime": 0,
+    "size": 351,
+    "weight": 1040,
+    "vsize": 260,
+    "fee": 10900,
+    "timestamp_offset": 59.033,
+    "scenario": "mixing_cluster",
+    "label_hint": "medium",
+    "description": "Secondary unconfirmed hop dispersing equal-denomination output.",
+    "vin": [
+      {
+        "txid": "90a96bc94a5768136acee298f374d9c3e6da7b60e4a129134184f756198f9744",
+        "vout": 2,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qkpqsjz4sz6z9znaax93zmsfhq5pc2x7e",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4950000
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q2uxf5a5g7l4g4vau4v64a2p3rx7tuqga",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2450000
+      },
+      {
+        "scriptpubkey_address": "bc1qzewk8hw35gdrje0pelhhfpuarwjrfyrw",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2489100
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "b8aa5144425d006a6a047be218f7184a8591c524f5bc5f385b93a935b622ede7",
+    "version": 2,
+    "locktime": 0,
+    "size": 688,
+    "weight": 2040,
+    "vsize": 510,
+    "fee": 2450000,
+    "timestamp_offset": 61.133,
+    "scenario": "fee_outlier",
+    "label_hint": "high",
+    "description": "High-value Taproot transfer with extreme priority fee rate (>400 sat/vB).",
+    "vin": [
+      {
+        "txid": "54a30c39941f8f2a7e14b44d9b1f7713f0b15b6e7d6d6fca8c90178fd3568bd3",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1pkw2gf5sxn0f2ey8x4y6xm9nyjvnegjsk",
+          "scriptpubkey_type": "v1_p2tr",
+          "value": 185000000
+        }
+      },
+      {
+        "txid": "077446cb5cb37fd7717a6be7f0bbded5b68b21a81bfdbe01a857f08b5e5aa9fd",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1pv9242mumhpqgrdlmxv68ztv9zk80ta8h",
+          "scriptpubkey_type": "v1_p2tr",
+          "value": 207000000
+        }
+      },
+      {
+        "txid": "c6425001f5ef1bf6c501300352982eb5e445565d6dad9e7e94f4a740dfc2e078",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1pdd88yd8ftn0hx6w8c5gf290q8nlvwl7v",
+          "scriptpubkey_type": "v1_p2tr",
+          "value": 229000000
+        }
+      },
+      {
+        "txid": "13f56c1a825168b2bc0553f95f1714456a247121cdcc801af1c3f18ebca079fe",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1pfn6wh4cpauu0v26gqyy8n5crpxk4ug4r",
+          "scriptpubkey_type": "v1_p2tr",
+          "value": 251000000
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1p8em02x2eq6pk9ee4r6rkgvpufy7eq8lk",
+        "scriptpubkey_type": "v1_p2tr",
+        "value": 799986000
+      },
+      {
+        "scriptpubkey_address": "bc1prdvf6weg30snrtg86cmat3u53khhr9e5",
+        "scriptpubkey_type": "v1_p2tr",
+        "value": 69564000
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "fc8f985231c04a754650ef90c826f7983b1d0637a7a315548147a880ec0dc4a5",
+    "version": 2,
+    "locktime": 0,
+    "size": 259,
+    "weight": 768,
+    "vsize": 192,
+    "fee": 68000,
+    "timestamp_offset": 61.369,
+    "scenario": "peel_chain",
+    "label_hint": "medium",
+    "description": "Peel chain hop #1 with sub-second broadcast interval.",
+    "vin": [
+      {
+        "txid": "564090883014f50abcbebdca7a63354e927d98930dcbd2423399e034215a580a",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qcqzjl56t885spjn3gpvtufn0cwygpmhu",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 68000000
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qpmuwtqe7m675dzsjjpecf0e0us96lnr6",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 63683846
+      },
+      {
+        "scriptpubkey_address": "3jUhHMqGtfnvMJSo3pyyvwkkqAZZPdZoc",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4248154
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "8fa39465768109cbe43d6cef43d974fd8bd4458b6dfbadd0e3dd4e3407b08c28",
+    "version": 2,
+    "locktime": 0,
+    "size": 259,
+    "weight": 768,
+    "vsize": 192,
+    "fee": 71500,
+    "timestamp_offset": 61.557,
+    "scenario": "peel_chain",
+    "label_hint": "medium",
+    "description": "Peel chain hop #2 with sub-second broadcast interval.",
+    "vin": [
+      {
+        "txid": "fc8f985231c04a754650ef90c826f7983b1d0637a7a315548147a880ec0dc4a5",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qpmuwtqe7m675dzsjjpecf0e0us96lnr6",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 63683846
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1ql27spxm9f6p5dn3eg5prnjems7mhk9pp",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 58931882
+      },
+      {
+        "scriptpubkey_address": "3SiyWe1dqn61GuMWXR22ZozXBBQVPBFkC",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4680464
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "d24047fb8c4e60b01a7a4acb9cec039f09151e5b23274e2b17aa27dca9748767",
+    "version": 2,
+    "locktime": 0,
+    "size": 259,
+    "weight": 768,
+    "vsize": 192,
+    "fee": 75000,
+    "timestamp_offset": 61.746,
+    "scenario": "peel_chain",
+    "label_hint": "medium",
+    "description": "Peel chain hop #3 with sub-second broadcast interval.",
+    "vin": [
+      {
+        "txid": "8fa39465768109cbe43d6cef43d974fd8bd4458b6dfbadd0e3dd4e3407b08c28",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1ql27spxm9f6p5dn3eg5prnjems7mhk9pp",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 58931882
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qpydxrnmnjnsh7y5u855rxz4nafypj043",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 52404666
+      },
+      {
+        "scriptpubkey_address": "3hMgTm9VPCqhQcHidobgDX7v7w4bvyJHK",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 6452216
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "ee4b120072ef2e88e4ab908da3737113942cee3266ad6147df43f5226304f4e5",
+    "version": 2,
+    "locktime": 0,
+    "size": 259,
+    "weight": 768,
+    "vsize": 192,
+    "fee": 78500,
+    "timestamp_offset": 61.947,
+    "scenario": "peel_chain",
+    "label_hint": "medium",
+    "description": "Peel chain hop #4 with sub-second broadcast interval.",
+    "vin": [
+      {
+        "txid": "d24047fb8c4e60b01a7a4acb9cec039f09151e5b23274e2b17aa27dca9748767",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qpydxrnmnjnsh7y5u855rxz4nafypj043",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 52404666
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qwppulm30c2x6xzeh7p25ahcs5yzkd6pt",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 46699367
+      },
+      {
+        "scriptpubkey_address": "3ZXMHEEga6pQrBjrn2C83w2MC3eJJKMGq",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 5626799
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "c5b03b58c9be674435827959024eecc20628772223bc1929512005adaa32409e",
+    "version": 2,
+    "locktime": 0,
+    "size": 259,
+    "weight": 768,
+    "vsize": 192,
+    "fee": 82000,
+    "timestamp_offset": 62.044,
+    "scenario": "peel_chain",
+    "label_hint": "high",
+    "description": "Peel chain hop #5 with sub-second broadcast interval.",
+    "vin": [
+      {
+        "txid": "ee4b120072ef2e88e4ab908da3737113942cee3266ad6147df43f5226304f4e5",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qwppulm30c2x6xzeh7p25ahcs5yzkd6pt",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 46699367
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q7h3j8m9xf2wpvuqlnvvmksx9juumq9eg",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 40593830
+      },
+      {
+        "scriptpubkey_address": "35ZAEJfnUH92EhkBVDBnuf9f2cdPF1hMN",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 6023537
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "ecc1bd8120967fb34038c30ca9ec350ceb340487c03f14de8846b283e3f8da2d",
+    "version": 2,
+    "locktime": 0,
+    "size": 259,
+    "weight": 768,
+    "vsize": 192,
+    "fee": 85500,
+    "timestamp_offset": 62.15,
+    "scenario": "peel_chain",
+    "label_hint": "high",
+    "description": "Peel chain hop #6 with sub-second broadcast interval.",
+    "vin": [
+      {
+        "txid": "c5b03b58c9be674435827959024eecc20628772223bc1929512005adaa32409e",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q7h3j8m9xf2wpvuqlnvvmksx9juumq9eg",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 40593830
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q3zv05uvewnuu3cuw0nlhzt3ndskqhrq0",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 36294719
+      },
+      {
+        "scriptpubkey_address": "3vxq4NU95H5ACau85GikVGnC9jm2KACkU",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4213611
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "faa3a3eb88ef23e19d489893a30b6dee6bf6a3b0ffd969f4b637f5d230bbd2ca",
+    "version": 2,
+    "locktime": 0,
+    "size": 259,
+    "weight": 768,
+    "vsize": 192,
+    "fee": 89000,
+    "timestamp_offset": 62.382,
+    "scenario": "combined_threat",
+    "label_hint": "high",
+    "description": "Peel chain hop #7 with sub-second broadcast interval.",
+    "vin": [
+      {
+        "txid": "ecc1bd8120967fb34038c30ca9ec350ceb340487c03f14de8846b283e3f8da2d",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q3zv05uvewnuu3cuw0nlhzt3ndskqhrq0",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 36294719
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q8xdwyhh5gym84cxq8e0aaduzwj9jm9e2",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 30900986
+      },
+      {
+        "scriptpubkey_address": "3bjsh4tKARXA5fQXLfrPp2fXPLhnv5rAd",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 5304733
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "0679d3591660c9ce75b8994ec4bba814a53976b760b67daff9c0bf7262b4508e",
+    "version": 2,
+    "locktime": 0,
+    "size": 259,
+    "weight": 768,
+    "vsize": 192,
+    "fee": 92500,
+    "timestamp_offset": 62.618,
+    "scenario": "combined_threat",
+    "label_hint": "high",
+    "description": "Peel chain hop #8 with sub-second broadcast interval.",
+    "vin": [
+      {
+        "txid": "faa3a3eb88ef23e19d489893a30b6dee6bf6a3b0ffd969f4b637f5d230bbd2ca",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q8xdwyhh5gym84cxq8e0aaduzwj9jm9e2",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 30900986
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qyn2e70ansmurj2hmcnhl39vk65wv8s78",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 25859166
+      },
+      {
+        "scriptpubkey_address": "3r32tq8kUYc5c5kih2rcKacHcAwarXrU4",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4949320
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "b1812f12c44ace4afbda449439d55b16d3c1fb705a154da2555bed9b9caf270c",
+    "version": 2,
+    "locktime": 0,
+    "size": 259,
+    "weight": 768,
+    "vsize": 192,
+    "fee": 96000,
+    "timestamp_offset": 62.779,
+    "scenario": "combined_threat",
+    "label_hint": "high",
+    "description": "Peel chain hop #9 with sub-second broadcast interval.",
+    "vin": [
+      {
+        "txid": "0679d3591660c9ce75b8994ec4bba814a53976b760b67daff9c0bf7262b4508e",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qyn2e70ansmurj2hmcnhl39vk65wv8s78",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 25859166
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qa96s434hg2lh3nxhj8jdhz2sl9g87pa5",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 21116847
+      },
+      {
+        "scriptpubkey_address": "3xA17hJjJCEhfvmJeDSVR2M3682k5wStD",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4646319
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "c2bfaff5c4ecada99b6abb52af89f1213b45666364522b059d5f03bfbb04acd2",
+    "version": 2,
+    "locktime": 0,
+    "size": 796,
+    "weight": 2360,
+    "vsize": 590,
+    "fee": 21000,
+    "timestamp_offset": 66.346,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine exchange batched withdrawal payout.",
+    "vin": [
+      {
+        "txid": "9c8fb807d047b029a5344593617b217c8383d0b4998ae068d824ec081255fd64",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qypydfwqckx56683qyw28vhh5cjjgf90j",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 15000000
+        }
+      },
+      {
+        "txid": "78468357331cb125f6652151d01d72b8c2106009d555ec54cf4be2cbfd93cd75",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qa0gupj94n338d5r0ydgqgf5ffzrn0veh",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 15000000
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qucgkqnrd6tn65206xwvcfrf6sqnjknel",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2151768
+      },
+      {
+        "scriptpubkey_address": "bc1qhqsc4kq9nj675fma6yvl4jyhfqaf83u9",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3029292
+      },
+      {
+        "scriptpubkey_address": "bc1qpvexmr26kxca73l33790qyka43tclcn3",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1734293
+      },
+      {
+        "scriptpubkey_address": "bc1qnsmp0y6us34m7flstktcyg6ykdnwk8sw",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1541054
+      },
+      {
+        "scriptpubkey_address": "bc1qucyp8lkrn6pxj3pxuqvsy9y60hpry5e9",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2468308
+      },
+      {
+        "scriptpubkey_address": "bc1q3asr7xyngy4vgzmjw3lvpqxpzcjj48du",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1577585
+      },
+      {
+        "scriptpubkey_address": "bc1qf997agg5t8hh72qcy3pz2gk34hryu0fm",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3162319
+      },
+      {
+        "scriptpubkey_address": "bc1qypydfwqckx56683qyw28vhh5cjjgf90j",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 14314381
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "5774e47399b2c19ca0f8a9be96a02c4b5ed069bd5d4c18e19a82d4e4a360cdc1",
+    "version": 2,
+    "locktime": 0,
+    "size": 796,
+    "weight": 2360,
+    "vsize": 590,
+    "fee": 21000,
+    "timestamp_offset": 70.062,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine exchange batched withdrawal payout.",
+    "vin": [
+      {
+        "txid": "da01c0e46afb633757ad8e06b726fd3fcadf2e57c1dcd7df86531484e0514b0b",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qypydfwqckx56683qyw28vhh5cjjgf90j",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 15000000
+        }
+      },
+      {
+        "txid": "9bb00bd7a4d76d2d3f5fbc254b78f84483fc361fef0a3b1979897be09fbd18ea",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qa0gupj94n338d5r0ydgqgf5ffzrn0veh",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 15000000
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qhq5td8zegj25rh8pgjne34ajc6q86gj3",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3124464
+      },
+      {
+        "scriptpubkey_address": "bc1q5vzglknfskvqfzctqg7493wfmf58u5xs",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 902398
+      },
+      {
+        "scriptpubkey_address": "bc1qs4yuul08f46mxskyy2r9fpy5djyz3lpk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2259609
+      },
+      {
+        "scriptpubkey_address": "bc1qaxqshdwflxdrnqgw7v3nnwus0zn9rts9",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2949360
+      },
+      {
+        "scriptpubkey_address": "bc1quzpjmwdeltsxxxqpwhcfecsv7vj4wdwa",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 981691
+      },
+      {
+        "scriptpubkey_address": "bc1q56ranyeprgy5f4epzagd3x2hf5zyc8qy",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1369207
+      },
+      {
+        "scriptpubkey_address": "bc1qe3ey2vwdx68mv9lxaezppcua06zwqgnu",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2422451
+      },
+      {
+        "scriptpubkey_address": "bc1qa0gupj94n338d5r0ydgqgf5ffzrn0veh",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 15969820
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "316e4f2e1671ffbd23711a6ba2e1270a320792a450012d472300b669d2965237",
+    "version": 2,
+    "locktime": 0,
+    "size": 1026,
+    "weight": 3040,
+    "vsize": 760,
+    "fee": 1850000,
+    "timestamp_offset": 70.202,
+    "scenario": "combined_threat",
+    "label_hint": "high",
+    "description": "Coordinated high-value fan-in/fan-out burst with urgent fee premium.",
+    "vin": [
+      {
+        "txid": "5d0fbf326c7866b460521aa5b962a1050f07ad6022ac32b0cf6d849695e4ca28",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qwftsuqfkj8s66hyjem5n3g8np0gpetrq",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 32000000
+        }
+      },
+      {
+        "txid": "ba201b1a5b604674f7f88d7533532efdb3510909aecffe31fcbf366c6e05c877",
+        "vout": 1,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qnzhqex63wlnnagwssj2d2eczxchlp6uk",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 33500000
+        }
+      },
+      {
+        "txid": "c26c493b9c3c8caea11a5f24dc85f6a90df0c9285d475e07adf153ba1e162353",
+        "vout": 2,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qwt0tstxhxxd87ygjdal2m63lxe0v49pz",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 35000000
+        }
+      },
+      {
+        "txid": "94fd56ff903a3e6040f4f032348ffb60388a480f2009f01fe16a89bec09e25a3",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qa3q94k2jr7sz2g3rv096y3u6y93ka0my",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 36500000
+        }
+      },
+      {
+        "txid": "1724d8d6c9f10ea468aa979cd7c547d62901b091a11e6f55a64f2839da6f2c09",
+        "vout": 1,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qzpklys7pw6m6gw2q65nuh03d2qlysjyv",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 38000000
+        }
+      },
+      {
+        "txid": "4eb829f146e10532b99b6d95c2463bb4656e3a4b38cfe622fc814c44d42cbde3",
+        "vout": 2,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q0yshvyf8zuxsphl6xg7etm6swf5gqu3m",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 39500000
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q7p44dacjzt8c0f6w9xsmqtuxauglngav",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 35441666
+      },
+      {
+        "scriptpubkey_address": "bc1qq535av9kcvmav7g3k4h9gyl7fhjyzz34",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 35441666
+      },
+      {
+        "scriptpubkey_address": "bc1qcuy2a0c6h3cqtjyzycyarg3ke3y8z0jp",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 35441666
+      },
+      {
+        "scriptpubkey_address": "bc1qtr68thmu7ze3qtqrlq5g60ymz5nq5ajp",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 35441666
+      },
+      {
+        "scriptpubkey_address": "bc1qgkky5uhaex0wf5xklfu3zr34jscct57d",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 35441666
+      },
+      {
+        "scriptpubkey_address": "bc1qcu2fsr09x60jqmhy505yx6tx4d4t2gcr",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 35441670
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "06fa721cd1775b929dfb78fdc66fb906cc5c43303816a4670804d97ef27d194d",
+    "version": 2,
+    "locktime": 0,
+    "size": 297,
+    "weight": 880,
+    "vsize": 220,
+    "fee": 185000,
+    "timestamp_offset": 70.369,
+    "scenario": "combined_threat",
+    "label_hint": "high",
+    "description": "Rapid downstream dispersal from combined high-risk hub transaction.",
+    "vin": [
+      {
+        "txid": "316e4f2e1671ffbd23711a6ba2e1270a320792a450012d472300b669d2965237",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q7p44dacjzt8c0f6w9xsmqtuxauglngav",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 35441666
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1p3w5nqmemlylqkacfuaxjd7d28c9xkx0e",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 17011999
+      },
+      {
+        "scriptpubkey_address": "bc1q0rfks7nd9x0sqdyqsrs4nn7zmtmnau7w",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 18244667
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "7398ac82031e4cfe74ebf9388b0dcfb88fa41023e4a06e3f69cd73d784ceabb8",
+    "version": 2,
+    "locktime": 0,
+    "size": 297,
+    "weight": 880,
+    "vsize": 220,
+    "fee": 185000,
+    "timestamp_offset": 70.53,
+    "scenario": "combined_threat",
+    "label_hint": "high",
+    "description": "Rapid downstream dispersal from combined high-risk hub transaction.",
+    "vin": [
+      {
+        "txid": "316e4f2e1671ffbd23711a6ba2e1270a320792a450012d472300b669d2965237",
+        "vout": 1,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qq535av9kcvmav7g3k4h9gyl7fhjyzz34",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 35441666
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1p5yfpj7ys5e2xswhz7fz97h69cxcp4ngz",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 17011999
+      },
+      {
+        "scriptpubkey_address": "bc1qwaxhz0d397kadcrxlcgqd9m6dnncswpu",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 18244667
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "e508b1d4d47660cfa6b67c85793385b4e0fb432729b8bdf0bca8000876e718c8",
+    "version": 2,
+    "locktime": 0,
+    "size": 297,
+    "weight": 880,
+    "vsize": 220,
+    "fee": 185000,
+    "timestamp_offset": 70.634,
+    "scenario": "combined_threat",
+    "label_hint": "high",
+    "description": "Rapid downstream dispersal from combined high-risk hub transaction.",
+    "vin": [
+      {
+        "txid": "316e4f2e1671ffbd23711a6ba2e1270a320792a450012d472300b669d2965237",
+        "vout": 2,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qcuy2a0c6h3cqtjyzycyarg3ke3y8z0jp",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 35441666
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1pd5lpxxum65jp965tx6s5vr8wm3g3zvy2",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 17011999
+      },
+      {
+        "scriptpubkey_address": "bc1qenphsklxxezvn8fnfalmp2l2exvzvd7y",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 18244667
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "3c97bf6cc7504b7fd3709d3ae0eef351fd3402c8c8c1e657aa39f8e5f2aa861d",
+    "version": 2,
+    "locktime": 0,
+    "size": 297,
+    "weight": 880,
+    "vsize": 220,
+    "fee": 185000,
+    "timestamp_offset": 70.711,
+    "scenario": "combined_threat",
+    "label_hint": "high",
+    "description": "Rapid downstream dispersal from combined high-risk hub transaction.",
+    "vin": [
+      {
+        "txid": "316e4f2e1671ffbd23711a6ba2e1270a320792a450012d472300b669d2965237",
+        "vout": 3,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qtr68thmu7ze3qtqrlq5g60ymz5nq5ajp",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 35441666
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1pg9jgccq59gh05q22fm0j3rmpyu5xrh8p",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 17011999
+      },
+      {
+        "scriptpubkey_address": "bc1qp068727r0dta4dd8wzcphvlda63xrt4z",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 18244667
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "16f7c9377ade3690ff484c4beee68f274af73afd07a9d4b09e002e6bbf7183f7",
+    "version": 2,
+    "locktime": 0,
+    "size": 297,
+    "weight": 880,
+    "vsize": 220,
+    "fee": 185000,
+    "timestamp_offset": 70.877,
+    "scenario": "combined_threat",
+    "label_hint": "high",
+    "description": "Rapid downstream dispersal from combined high-risk hub transaction.",
+    "vin": [
+      {
+        "txid": "316e4f2e1671ffbd23711a6ba2e1270a320792a450012d472300b669d2965237",
+        "vout": 4,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qgkky5uhaex0wf5xklfu3zr34jscct57d",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 35441666
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1pwe9hqf0nhcrkfual6s6rnfcq6nnnv3ff",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 17011999
+      },
+      {
+        "scriptpubkey_address": "bc1q9crceddl5svntt8r06a6n89m47gvpzgh",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 18244667
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "77ade61f6eec137a9908414ecb04fc99f596d355cf0a32765685a6c142b5d0a2",
+    "version": 2,
+    "locktime": 0,
+    "size": 365,
+    "weight": 1084,
+    "vsize": 271,
+    "fee": 9160,
+    "timestamp_offset": 74.929,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "e9de82ccc1bdfd397d700e7b80ead6cbd1c1b9277b93b69d4cddbdd0015a6d92",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qkgdftj272pnq7gma6jmfsndq5uv6vqh3",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 1311193
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1paah84lfzuwyfrfgw259d2527mhhggf9u",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 547655
+      },
+      {
+        "scriptpubkey_address": "bc1qgmduc29arcw3k7vcgx9rmpx8e6rwn9ay",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 754378
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "1cc94429a0e340e5f148e6fd505a5093eeecc3597f85eda0c216b274de4d4da6",
+    "version": 2,
+    "locktime": 0,
+    "size": 255,
+    "weight": 756,
+    "vsize": 189,
+    "fee": 7467,
+    "timestamp_offset": 76.791,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "943381d740e240052578c2318014a5e24917aa5b4ecc14b2f7ea7a6bf0e1bb04",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qmr7e9tsrmnwt4l7xhej98rla9zggvxpf",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 7249076
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qhk70zzstjf4vmrxja8msn5r9fqy74dvx",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 5542697
+      },
+      {
+        "scriptpubkey_address": "bc1q3uq47q67zqs3u6mlp4kxxa3vh3ec36lk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1698912
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "4538d1084bdba57ba700dfefdf792df233805ad063e2b82535f5fdedc6b20d1c",
+    "version": 2,
+    "locktime": 0,
+    "size": 360,
+    "weight": 1068,
+    "vsize": 267,
+    "fee": 6088,
+    "timestamp_offset": 79.308,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "383c23c95353adec595708feaedf6d03450a87e0986739f065f6672e0d7096e1",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q83dlrtppwf0kqy4yajgz7q6fxyrxrrxl",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 7500099
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "38XP66xvxYZvQ8Gwb1w2W23N1Ji9tKP6j",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3644697
+      },
+      {
+        "scriptpubkey_address": "bc1qhhun2jctkwnuu4xvvtjev8znyhraar50",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3849314
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "937f181f4f09d06c4f1f2ca8b3f94af8b60c9243de0f8e7011ea26f41981c520",
+    "version": 2,
+    "locktime": 0,
+    "size": 183,
+    "weight": 544,
+    "vsize": 136,
+    "fee": 1289,
+    "timestamp_offset": 80.767,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "e51e0b21f1e4315eed45f39dd4dde0395d3424b215399fdcaa90f6dc8f380b2a",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qv94rffqr7g7l5mlx3lmll8l5t46p4rzm",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 3844634
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qfatwxacx42mmxy5aafwgn2ukdvaw6lky",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2679221
+      },
+      {
+        "scriptpubkey_address": "bc1q2ah9nth5k52cnk5uaym9p3hrl9mckltp",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1164124
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "d963ce14b6fcd025bb9ab53807fd6b7d0bbebf2f8c6e3c29aad1ef72fa9a2271",
+    "version": 2,
+    "locktime": 0,
+    "size": 263,
+    "weight": 780,
+    "vsize": 195,
+    "fee": 3265,
+    "timestamp_offset": 84.702,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "07bec587f0d471bd18e357dc1bdfaae06b9e8645c9ff852b88e9f2a1fb0f38e0",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q2ah9nth5k52cnk5uaym9p3hrl9mckltp",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 8776108
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q2ah9nth5k52cnk5uaym9p3hrl9mckltp",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 5412650
+      },
+      {
+        "scriptpubkey_address": "bc1qtehywlhg95nfeuny60vj6lsrpej3cjvg",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3360193
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "fa9bb2527ffa74a0a9b880bb51609381866986665163e7d10e9162f2279a00e5",
+    "version": 2,
+    "locktime": 0,
+    "size": 247,
+    "weight": 732,
+    "vsize": 183,
+    "fee": 1885,
+    "timestamp_offset": 87.716,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "346ab7c3b9702afcefaf82742b33bc937d1674bebf818063286afe49cb7bfea9",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q6zugjhkq4lgg65zcgmhtq04l7j72x88f",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 6979332
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qskns6nfvdfcjywh4nx9je537vvuqqru9",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4971015
+      },
+      {
+        "scriptpubkey_address": "bc1qya7phszhsflwdk9vxkw79djutkc5z4sj",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2006432
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "7cd5fc127beca2b56f7f53acc333834eaf4e04212a0f2976984218bbc500bc60",
+    "version": 2,
+    "locktime": 0,
+    "size": 216,
+    "weight": 640,
+    "vsize": 160,
+    "fee": 1459,
+    "timestamp_offset": 90.267,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "292cf4e752692e44d3af4b367c184330d0c54500b52093459df7bef1390bdae7",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qtsvvz9473snqvv9u6sf66e5xrq49p085",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 10991097
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qes2qznqkhrcy29nvvc7e446qje5hpwgt",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 8247915
+      },
+      {
+        "scriptpubkey_address": "bc1qxuh5hjgkceq8zd62gae2wyks7d855dd8",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2741723
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "750593427f4557d35ea01e355b2c8452464828eeae6d0e8b0d34699bc3e83232",
+    "version": 2,
+    "locktime": 0,
+    "size": 244,
+    "weight": 724,
+    "vsize": 181,
+    "fee": 3031,
+    "timestamp_offset": 92.203,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "6c85a7b2d73564cc66af6cfac7530072377737c6c2489cc363faad0b0beeaf79",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qvfg93vp6mnmkxlhpsw7ff7y44z6zmua2",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 7227999
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3ZkR6BpKPQkSjF6JyDMA4QMLiszFMc8gL",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3521402
+      },
+      {
+        "scriptpubkey_address": "bc1q7z6zjqs3dzspt3spdezkv3dzu75q264h",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3703566
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "374506e8b2faa0a20cb0e4273b733b5e063fbd644289f8e84871a67179604700",
+    "version": 2,
+    "locktime": 0,
+    "size": 406,
+    "weight": 1204,
+    "vsize": 301,
+    "fee": 12634,
+    "timestamp_offset": 95.866,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "ed73f481e50ed54a63dc39d5a302a5cdc8bb9a16df3b878f1dc9afcca0239040",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qxsn7vz8262yt7ntc8grsnhlg2hzhyqts",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 998731
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3z89rJ4Edaujm5P6BL1psXYuYypRdwHf1",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 798556
+      },
+      {
+        "scriptpubkey_address": "bc1qxuh5hjgkceq8zd62gae2wyks7d855dd8",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 187541
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "1e9d9b973572a4f066d06c7268d0b421d6374d865205204c5eb41111a8a75260",
+    "version": 2,
+    "locktime": 0,
+    "size": 202,
+    "weight": 600,
+    "vsize": 150,
+    "fee": 1914,
+    "timestamp_offset": 97.731,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "62aef0b3aa3075160adebc31c5bde17f507112d597bd573dd9dbf5e63f0c1870",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qhk70zzstjf4vmrxja8msn5r9fqy74dvx",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 6878339
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qc5758rpfm6dxvk6e3jnrmrg2zs72patx",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2414900
+      },
+      {
+        "scriptpubkey_address": "bc1q7su0zw8m5jf85u2x5pw988fsmfeagq7y",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4461525
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "bbc3a7db44caa9fc670cdf5e52119c6a55b8641a8185d514e0d6ed87c67b42cf",
+    "version": 2,
+    "locktime": 0,
+    "size": 373,
+    "weight": 1108,
+    "vsize": 277,
+    "fee": 8355,
+    "timestamp_offset": 101.726,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "b5f174d700f7f07ff8634535b717a0952deff9a6ef9507d572dd7266c62de691",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qw0ghfqdwv3k8wvsju4u56ugc9gpr48j7",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 7246887
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qwxfdchpum2v3lxgqqgnu30sudlmntt6s",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4471018
+      },
+      {
+        "scriptpubkey_address": "bc1qw0ghfqdwv3k8wvsju4u56ugc9gpr48j7",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2767514
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "ace41be0409f234a08b8e93f09f783b29fee9b8d916632c47349188fdb791516",
+    "version": 2,
+    "locktime": 0,
+    "size": 324,
+    "weight": 960,
+    "vsize": 240,
+    "fee": 89033,
+    "timestamp_offset": 103.735,
+    "scenario": "fee_outlier",
+    "label_hint": "medium",
+    "description": "Elevated fee-rate single-output consolidation.",
+    "vin": [
+      {
+        "txid": "3026812296f0cae59741770201e2382aeb27bf2f6c23150a1136e092a46ab13b",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qz75qnh6uetk4hufdnvw7l5acd9rhzm9f",
+          "scriptpubkey_type": "v1_p2tr",
+          "value": 120772208
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1ph5v8frg5m8axehqtfnaew5ujyzgyvxh5",
+        "scriptpubkey_type": "v1_p2tr",
+        "value": 120683175
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "598b1d161fee834e26dbae612556c56de1b2bb58667e633f096e9f9bb25379df",
+    "version": 2,
+    "locktime": 0,
+    "size": 324,
+    "weight": 960,
+    "vsize": 240,
+    "fee": 108123,
+    "timestamp_offset": 106.013,
+    "scenario": "fee_outlier",
+    "label_hint": "medium",
+    "description": "Elevated fee-rate single-output consolidation.",
+    "vin": [
+      {
+        "txid": "4947029c5f5c934e1d61804238fb200e8d8b00c081482907498ebce7ee832f6b",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qwxfdchpum2v3lxgqqgnu30sudlmntt6s",
+          "scriptpubkey_type": "v1_p2tr",
+          "value": 111993471
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1p8p5sdrqgtn62hek95squx8xsgqsje7mg",
+        "scriptpubkey_type": "v1_p2tr",
+        "value": 111885348
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "d5571b9c40bc2bace90b230edbb59db375def1c1202166d7a149dec49e81da9e",
+    "version": 2,
+    "locktime": 0,
+    "size": 245,
+    "weight": 728,
+    "vsize": 182,
+    "fee": 1710,
+    "timestamp_offset": 109.801,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "de7f2ab8370a8f79dc4750c145da69674c7afc94fe6c2fd817ae3d679a6c0a1a",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qmluvyvu2qq37hrwsnc5s7k4eceq292r7",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 1494047
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qw0ghfqdwv3k8wvsju4u56ugc9gpr48j7",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 578099
+      },
+      {
+        "scriptpubkey_address": "bc1qw2m0vwvms7xakaxzrpnsk7v33vfl6a70",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 914238
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "4e9acceb627a595d2e78d6f151e8bd7c5f74060823fce9a6ef3bb83049237df0",
+    "version": 2,
+    "locktime": 0,
+    "size": 387,
+    "weight": 1148,
+    "vsize": 287,
+    "fee": 2408,
+    "timestamp_offset": 111.537,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "564dc827f387f1f92937c26d8a25d3156b11c297c43e06073bd4227eff5e19e3",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qxuh5hjgkceq8zd62gae2wyks7d855dd8",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 9862650
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q7z6zjqs3dzspt3spdezkv3dzu75q264h",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3895691
+      },
+      {
+        "scriptpubkey_address": "bc1q7su0zw8m5jf85u2x5pw988fsmfeagq7y",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 5964551
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "4206572984414ccfd66f4b683b7656fa6592dec3c2ca3c2517b68635afc9fc2f",
+    "version": 2,
+    "locktime": 0,
+    "size": 318,
+    "weight": 944,
+    "vsize": 236,
+    "fee": 2733,
+    "timestamp_offset": 113.509,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "1a7f549dc6310deb2e3b1c635235ad13a59fc55d657a32866078676ae40587e3",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qxuh5hjgkceq8zd62gae2wyks7d855dd8",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4606272
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1pl23z96vwzcm5y2khfd7az2d8qe2h5xqj",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3245612
+      },
+      {
+        "scriptpubkey_address": "bc1q3fwd7e8krdzvspnjc8n4x3gjq6fj8pxd",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1357927
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "49fdfe9193db639bc4170a47c5d51caf44482acf3f9cde68aa519cefb19499fe",
+    "version": 2,
+    "locktime": 0,
+    "size": 396,
+    "weight": 1176,
+    "vsize": 294,
+    "fee": 12332,
+    "timestamp_offset": 117.51,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "bf6bd978a975066793c3ce34360a0d3e058cd79a7fe82bf06dad67af514cce1c",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qwgg0r0fwrgu5njml2g3ddfjh6j9e02rk",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 7838755
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3ZkR6BpKPQkSjF6JyDMA4QMLiszFMc8gL",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 7026977
+      },
+      {
+        "scriptpubkey_address": "bc1q0zv8yrkcwsyk29l90eew54yd6y7hghzj",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 799446
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "cae514250eda7eedd4c40b1d8a767d93cf1328fd066bd4d8afe2f90b7de78176",
+    "version": 2,
+    "locktime": 0,
+    "size": 265,
+    "weight": 788,
+    "vsize": 197,
+    "fee": 3926,
+    "timestamp_offset": 119.507,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "48ec29361b9f313823382fd9ee634a9b7aa5a0369ecb36d738583a716ff57a75",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qxp6m77ta4mxwd5fkyq66ks7k4p5wfxk2",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 1304126
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q4w7v0ruhpeguemfyd0aexp2yzq09qgn8",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 567876
+      },
+      {
+        "scriptpubkey_address": "bc1qwlmllnk7uemxekmsmmm3g23xaq3j23u0",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 732324
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "989f6e5d570fb7fa68f6d3bd822ff580812e323ab08b2436fa04aff84cbc6b4c",
+    "version": 2,
+    "locktime": 0,
+    "size": 411,
+    "weight": 1220,
+    "vsize": 305,
+    "fee": 10857,
+    "timestamp_offset": 123.661,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "7e8133be5a118d5c4e059ab2085c0cddbdbc2c1add889fc743cfa76389a2db48",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qjpcktendlykspqqh4hlxj2dl5nzkxxvg",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 281249
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qes2qznqkhrcy29nvvc7e446qje5hpwgt",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 139159
+      },
+      {
+        "scriptpubkey_address": "bc1qvfg93vp6mnmkxlhpsw7ff7y44z6zmua2",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 131233
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "ba2a05d26f46f544ba34d24b1c86a2af13efb7c3710fb5156c4a340f1e3db09c",
+    "version": 2,
+    "locktime": 0,
+    "size": 234,
+    "weight": 696,
+    "vsize": 174,
+    "fee": 2876,
+    "timestamp_offset": 125.802,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "96dd8eb61eaebf191b171e39adb82cddd531ad5b6258f7dd2452697e41e7c505",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qtehywlhg95nfeuny60vj6lsrpej3cjvg",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 9431552
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q4ee84l8dkgwastul7wq53pujvdnypv90",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 6436546
+      },
+      {
+        "scriptpubkey_address": "bc1qhk70zzstjf4vmrxja8msn5r9fqy74dvx",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2992130
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "b30fed50304e310a72632c7bc61e1ab88fca9123d95f3b0e3c9f7e55b9545364",
+    "version": 2,
+    "locktime": 0,
+    "size": 268,
+    "weight": 796,
+    "vsize": 199,
+    "fee": 7698,
+    "timestamp_offset": 129.127,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "790a7520a923a058bb9472460030c9d6aa7462c3517776c1a0fce68a8b020b89",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qmluvyvu2qq37hrwsnc5s7k4eceq292r7",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 8346204
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3z89rJ4Edaujm5P6BL1psXYuYypRdwHf1",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 6798859
+      },
+      {
+        "scriptpubkey_address": "bc1qya7phszhsflwdk9vxkw79djutkc5z4sj",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1539647
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "71d07b873655e3bdb7dde7c206fce6de2adec9a02107765f506102dabfac94ae",
+    "version": 2,
+    "locktime": 0,
+    "size": 324,
+    "weight": 960,
+    "vsize": 240,
+    "fee": 119712,
+    "timestamp_offset": 132.849,
+    "scenario": "fee_outlier",
+    "label_hint": "medium",
+    "description": "Elevated fee-rate single-output consolidation.",
+    "vin": [
+      {
+        "txid": "f13c87a63ed15324db51d2d85b7b5bc06930f3de8f856daa8a80fb7647322fae",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qhhun2jctkwnuu4xvvtjev8znyhraar50",
+          "scriptpubkey_type": "v1_p2tr",
+          "value": 92769200
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1pxtdlaf86na6vskm2dya7cd5kcv3sxuvk",
+        "scriptpubkey_type": "v1_p2tr",
+        "value": 92649488
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "a6108500e8354b0b917220445be1a69a3c76a452fbc16faa3b9744247e0f7205",
+    "version": 2,
+    "locktime": 0,
+    "size": 372,
+    "weight": 1104,
+    "vsize": 276,
+    "fee": 8748,
+    "timestamp_offset": 136.033,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "b35189adda141cca7791de31cb9fed11d2b510d99657111ad0eadfdf21aec9f0",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qtehywlhg95nfeuny60vj6lsrpej3cjvg",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 7562769
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qnlnsmsq9nq5vchptqahyn37387fw4amd",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4974313
+      },
+      {
+        "scriptpubkey_address": "bc1q2ah9nth5k52cnk5uaym9p3hrl9mckltp",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2579708
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "529674ec7299e653df9eb81f714b7190c400a914f166dfafad40536db63bd212",
+    "version": 2,
+    "locktime": 0,
+    "size": 194,
+    "weight": 576,
+    "vsize": 144,
+    "fee": 5214,
+    "timestamp_offset": 140.079,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "6c1093ed9333718dfdf9bc5213fc055aae2c2e29f3755e552c6c5d7177407ba3",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qsrrdywynndwuprx7t73gzqh3cuua3d9f",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 9303486
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qxsn7vz8262yt7ntc8grsnhlg2hzhyqts",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 6233378
+      },
+      {
+        "scriptpubkey_address": "bc1qya7phszhsflwdk9vxkw79djutkc5z4sj",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3064894
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "d1715c34e46794276acb9a75f54b72902ffa0fc0614b0cb0f5b7a07f384b6854",
+    "version": 2,
+    "locktime": 0,
+    "size": 253,
+    "weight": 752,
+    "vsize": 188,
+    "fee": 5803,
+    "timestamp_offset": 141.836,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "34a1b0e70ca06080a363b9c6cb88b09e16118e02de272e8e28bde7545c07a124",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q0zuwsrth2y08rjd7w9syeg95584q44ae",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 6153042
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qskns6nfvdfcjywh4nx9je537vvuqqru9",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4406423
+      },
+      {
+        "scriptpubkey_address": "bc1qgmduc29arcw3k7vcgx9rmpx8e6rwn9ay",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1740816
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "1a5910ef325326baa0789e677a436647bf2ef79db462244d42a828df597af316",
+    "version": 2,
+    "locktime": 0,
+    "size": 237,
+    "weight": 704,
+    "vsize": 176,
+    "fee": 7245,
+    "timestamp_offset": 145.712,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "00e2518a9a232936587bde07a72c5277599fc1d143b877e27d625889db8bb729",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q3uq47q67zqs3u6mlp4kxxa3vh3ec36lk",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4121793
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1p5rdn5v7mv5vgxqhczhvtxlgk37rk4sju",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3274869
+      },
+      {
+        "scriptpubkey_address": "bc1qes2qznqkhrcy29nvvc7e446qje5hpwgt",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 839679
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "94ab0e54082f4c295871519651af2daec205a413684f896ec70dabb44405b7e4",
+    "version": 2,
+    "locktime": 0,
+    "size": 274,
+    "weight": 812,
+    "vsize": 203,
+    "fee": 2552,
+    "timestamp_offset": 147.614,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "9020540d271735b62f3c908f693f50d11fbc0f990ea617d7c97b7915d82f7dfa",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q7su0zw8m5jf85u2x5pw988fsmfeagq7y",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4313555
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qtehywlhg95nfeuny60vj6lsrpej3cjvg",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3171617
+      },
+      {
+        "scriptpubkey_address": "bc1qnlnsmsq9nq5vchptqahyn37387fw4amd",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1139386
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "cba0d340d278c9ed38be043b30868147e734dcaabf46b617a0cac983ab0d5673",
+    "version": 2,
+    "locktime": 0,
+    "size": 287,
+    "weight": 852,
+    "vsize": 213,
+    "fee": 7608,
+    "timestamp_offset": 151.418,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "cda8667ccdd9073cdc71ad91b04aeb04e9616accc1f9a69f16fd92a302ecf990",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qwlmllnk7uemxekmsmmm3g23xaq3j23u0",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 6016294
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q7su0zw8m5jf85u2x5pw988fsmfeagq7y",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4982568
+      },
+      {
+        "scriptpubkey_address": "bc1qes2qznqkhrcy29nvvc7e446qje5hpwgt",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1026118
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "e7dff54d3dead95d5fd71083a9f20461f3fd592c1db4d4ffd6bd057aa2ea0bab",
+    "version": 2,
+    "locktime": 0,
+    "size": 278,
+    "weight": 824,
+    "vsize": 206,
+    "fee": 3973,
+    "timestamp_offset": 154.666,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "484c98c3ea8cda56e24c6e1fc4f48e8576d48eda389ad1c41ec72266cf3ce76d",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qljgvta4f9klr72ry4jwzfswnnmgc3hz0",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 1314686
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q443n3dlj4lrdegtl3ej00a6ecv20acwk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 825976
+      },
+      {
+        "scriptpubkey_address": "bc1qes2qznqkhrcy29nvvc7e446qje5hpwgt",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 484737
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "6d4ba6ad4547b4774ab1eafa4a9afd7e1ce168e95c540482803a0b642b02ebc9",
+    "version": 2,
+    "locktime": 0,
+    "size": 272,
+    "weight": 808,
+    "vsize": 202,
+    "fee": 1684,
+    "timestamp_offset": 156.389,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "0f0362492683a6d117ce073299e2629c1be32e628619de1e3cabf82ab01641c8",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qxp6m77ta4mxwd5fkyq66ks7k4p5wfxk2",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 9890679
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q75ewufusk79akx25yl2u25puh49krasd",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 6705867
+      },
+      {
+        "scriptpubkey_address": "bc1q3fwd7e8krdzvspnjc8n4x3gjq6fj8pxd",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3183128
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "c3f6fdc9a45ddda9ef642bdb12663704ce593e093b9e594a175a2650a5e029aa",
+    "version": 2,
+    "locktime": 0,
+    "size": 380,
+    "weight": 1128,
+    "vsize": 282,
+    "fee": 3850,
+    "timestamp_offset": 159.011,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "db9e52c191ec5df876bdf0a5e0bb2327f2b72af77bbe6848b064eea84e79ed41",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qtpg2zn8x08tptfgv52ffnu9tvv973pe3",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 6612506
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1p5hhw547npl0jm6yfdgekr6pspuknpckf",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2474364
+      },
+      {
+        "scriptpubkey_address": "bc1qwgg0r0fwrgu5njml2g3ddfjh6j9e02rk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4134292
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "35c869e538459d618203c3d14cc8170bb861b5da4406c17d44f3626e4d2c503d",
+    "version": 2,
+    "locktime": 0,
+    "size": 330,
+    "weight": 980,
+    "vsize": 245,
+    "fee": 2315,
+    "timestamp_offset": 161.867,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "fc9df622b70d89e1cce3cda8a397b594b33f5baa755bbe2bbdb33841dd5f11bb",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qps3a6qa7qspcurdnauvjhgfcvn2cg0kk",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 6260622
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q443n3dlj4lrdegtl3ej00a6ecv20acwk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4476759
+      },
+      {
+        "scriptpubkey_address": "bc1qwlmllnk7uemxekmsmmm3g23xaq3j23u0",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1781548
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "65e21144607998fa37ddffe1225df644c798bd3efc2a9eadfe6431a92d76c809",
+    "version": 2,
+    "locktime": 0,
+    "size": 288,
+    "weight": 856,
+    "vsize": 214,
+    "fee": 6493,
+    "timestamp_offset": 164.146,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "069639777b94027b0f080db5212fc4eaddfab1229616ba26acfa265555fbbe83",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qmr7e9tsrmnwt4l7xhej98rla9zggvxpf",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 8658103
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qw2m0vwvms7xakaxzrpnsk7v33vfl6a70",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4580167
+      },
+      {
+        "scriptpubkey_address": "bc1qgmduc29arcw3k7vcgx9rmpx8e6rwn9ay",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4071443
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "a643c82e80a5202fb5298727dcac34d0e358ec470976e2c43055b517277806ed",
+    "version": 2,
+    "locktime": 0,
+    "size": 394,
+    "weight": 1168,
+    "vsize": 292,
+    "fee": 7860,
+    "timestamp_offset": 165.902,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "4b305def5f6f94976630be273b1037899ea1db5cb8442931ff56414c0561ac3d",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qya7phszhsflwdk9vxkw79djutkc5z4sj",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 3069694
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "342eESKS1AcxSwKLN9FN7JMmJr252VQLk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1755476
+      },
+      {
+        "scriptpubkey_address": "bc1q3uq47q67zqs3u6mlp4kxxa3vh3ec36lk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1306358
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "229f32adbd2c6843527320d964901f4e797d71a91823d2d8dec1bee97fc1c6cd",
+    "version": 2,
+    "locktime": 0,
+    "size": 334,
+    "weight": 992,
+    "vsize": 248,
+    "fee": 5573,
+    "timestamp_offset": 168.105,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "34e188be47a04d9509b96b4c78c1665b275cbc0d365efda8731271e704ce71f8",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q2hpqmqpkwrshwckme8g3xu3rvg9z5fv4",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 7951207
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1paah84lfzuwyfrfgw259d2527mhhggf9u",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3714868
+      },
+      {
+        "scriptpubkey_address": "bc1qg4qrng69lr72pdtdejhmc6hsa67l9l2m",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4230766
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "754588b62e977f30e2ea04595d838f31802eee2fe29e5cb71958243e756a85c7",
+    "version": 2,
+    "locktime": 0,
+    "size": 263,
+    "weight": 780,
+    "vsize": 195,
+    "fee": 5956,
+    "timestamp_offset": 171.35,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "928d30803792b608dab8649791148768951203c775dd74e42c06bf9907cfac72",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qrgre2jl6a8fa7taw9rlgln8zeejurvwa",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 1716777
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qhk70zzstjf4vmrxja8msn5r9fqy74dvx",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 810163
+      },
+      {
+        "scriptpubkey_address": "bc1qsrrdywynndwuprx7t73gzqh3cuua3d9f",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 900658
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "703c82306635382a8c4507d5398a3f79e8a4a3e209cb5de450d9670460037a76",
+    "version": 2,
+    "locktime": 0,
+    "size": 206,
+    "weight": 612,
+    "vsize": 153,
+    "fee": 3509,
+    "timestamp_offset": 172.818,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "9653179f6f043eaa59114fd0ebebe729a45fd58e69d8a8737ccf02abd762527d",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qhk70zzstjf4vmrxja8msn5r9fqy74dvx",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 10405475
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qwxfdchpum2v3lxgqqgnu30sudlmntt6s",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 8710349
+      },
+      {
+        "scriptpubkey_address": "bc1qsq58exlwre5s8sklh2vly5pme2dx3y07",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1691617
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "b382b675446e16b13b9f58fc605ff878ae6a5a9c8b4dd87904c683e931fe184f",
+    "version": 2,
+    "locktime": 0,
+    "size": 328,
+    "weight": 972,
+    "vsize": 243,
+    "fee": 3562,
+    "timestamp_offset": 175.603,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "f6040d4bb0257830fd61d845ae19509fb552754a3e00d0a1796dad8b450b1fe0",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qwgg0r0fwrgu5njml2g3ddfjh6j9e02rk",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 1938238
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1pnlefljunk37hexshxcwnvfk7tpsrz5tr",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1532767
+      },
+      {
+        "scriptpubkey_address": "bc1qtsvvz9473snqvv9u6sf66e5xrq49p085",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 401909
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "3010361dadda98147ca7f9250df7db91a19367fcd1630639492073d42f0e1c66",
+    "version": 2,
+    "locktime": 0,
+    "size": 228,
+    "weight": 676,
+    "vsize": 169,
+    "fee": 5923,
+    "timestamp_offset": 178.563,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "d104d8146e9030fc55d2f00584fe0f205e287ad6b87a42991ad92fd632fd86c2",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qxuh5hjgkceq8zd62gae2wyks7d855dd8",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 7808158
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q7z6zjqs3dzspt3spdezkv3dzu75q264h",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 5595511
+      },
+      {
+        "scriptpubkey_address": "bc1q7z6zjqs3dzspt3spdezkv3dzu75q264h",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2206724
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "384a25398bdd24291c81a24b05c7b7b26b80f919022f1100fd8e61a8a6a50d9f",
+    "version": 2,
+    "locktime": 0,
+    "size": 371,
+    "weight": 1100,
+    "vsize": 275,
+    "fee": 6216,
+    "timestamp_offset": 181.679,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "0905a0bbb50527a502ad790b26e8b4dc462a5a1dae97ef8661e01e2225fd7947",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qgmduc29arcw3k7vcgx9rmpx8e6rwn9ay",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 7309521
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1paah84lfzuwyfrfgw259d2527mhhggf9u",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3195465
+      },
+      {
+        "scriptpubkey_address": "bc1q7z6zjqs3dzspt3spdezkv3dzu75q264h",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4107840
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "cb40cb45f078ebab2d8167e1734fda8cd7068732cc8aa48ca36644ef4a45a07d",
+    "version": 2,
+    "locktime": 0,
+    "size": 349,
+    "weight": 1036,
+    "vsize": 259,
+    "fee": 7494,
+    "timestamp_offset": 183.805,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "6c1f506e8a0000eae2f75c50026adcaa6075917e6526f034c36c6ac506f5cfcc",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qljgvta4f9klr72ry4jwzfswnnmgc3hz0",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 8895959
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3ZkR6BpKPQkSjF6JyDMA4QMLiszFMc8gL",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4453375
+      },
+      {
+        "scriptpubkey_address": "bc1qw0ghfqdwv3k8wvsju4u56ugc9gpr48j7",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4435090
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "db919a1a936c46d9a77ac496bb4dc806ef001d218d1ffcedeeb468b77100a0f8",
+    "version": 2,
+    "locktime": 0,
+    "size": 229,
+    "weight": 680,
+    "vsize": 170,
+    "fee": 2087,
+    "timestamp_offset": 185.861,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "5cb7a7a7363bb5d73590e99892e0470ba4756c9e5f9425267d5ea332de2259bf",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q3fwd7e8krdzvspnjc8n4x3gjq6fj8pxd",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 1501868
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qwkm4dvqjch95ztxlgp3nep7v6p444erk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 840881
+      },
+      {
+        "scriptpubkey_address": "bc1qhk70zzstjf4vmrxja8msn5r9fqy74dvx",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 658900
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "ed2d9324b5d3112300257ef8918f4dd58e1be977b5e2ea4be74c440ee899eb9c",
+    "version": 2,
+    "locktime": 0,
+    "size": 325,
+    "weight": 964,
+    "vsize": 241,
+    "fee": 2212,
+    "timestamp_offset": 187.441,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "8c4f34b3f8e6033dbdb44c89410b7262719e7ca85c41bd46f455148e8038fab4",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q3fwd7e8krdzvspnjc8n4x3gjq6fj8pxd",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 7966912
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qc5758rpfm6dxvk6e3jnrmrg2zs72patx",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 6436195
+      },
+      {
+        "scriptpubkey_address": "bc1qc5758rpfm6dxvk6e3jnrmrg2zs72patx",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1528505
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "c0f0dab06ab1c4f9bae9a0e49277d422938547ce2322e4312fffd0574fc04026",
+    "version": 2,
+    "locktime": 0,
+    "size": 249,
+    "weight": 740,
+    "vsize": 185,
+    "fee": 6603,
+    "timestamp_offset": 191.61,
+    "scenario": "burst_velocity",
+    "label_hint": "medium",
+    "description": "Elevated short-window broadcast velocity sequence.",
+    "vin": [
+      {
+        "txid": "9a6acee71b5db1ddbc54c6e065fd40090857e7cb86cd8107dfa4e1543c411de6",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qqxvx5uu04dudpluwdpderrcfx6628qpn",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 34316962
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q92rt37js5ly48seej8g89sxt84th5luk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 28134494
+      },
+      {
+        "scriptpubkey_address": "bc1qqnqm4qtwn5eu5m9uv9sqwx0l9jxfnfql",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 6175865
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "99a4d53cc0953453cb2e0d2eda2f86b5fe10ea21412c9a66be7d475bd3c962ae",
+    "version": 2,
+    "locktime": 0,
+    "size": 249,
+    "weight": 740,
+    "vsize": 185,
+    "fee": 4109,
+    "timestamp_offset": 191.73,
+    "scenario": "burst_velocity",
+    "label_hint": "medium",
+    "description": "Elevated short-window broadcast velocity sequence.",
+    "vin": [
+      {
+        "txid": "c0f0dab06ab1c4f9bae9a0e49277d422938547ce2322e4312fffd0574fc04026",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q92rt37js5ly48seej8g89sxt84th5luk",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 28134494
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qsv8d9ths4jcqzwkrxwsl5m3geszfryur",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 23066915
+      },
+      {
+        "scriptpubkey_address": "bc1qcftlve55jq0ekyup57eym06z424xakzj",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 5063470
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "9c9958e18eebd85c2aa0fd9e14e901a31c0e99c7e59ee30c989010f64969869a",
+    "version": 2,
+    "locktime": 0,
+    "size": 369,
+    "weight": 1096,
+    "vsize": 274,
+    "fee": 9588,
+    "timestamp_offset": 194.115,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "7cc46f79d53d5cf3e8bf7a057f3412442df2c1aea1e7f53ca228423221883da9",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qw0ghfqdwv3k8wvsju4u56ugc9gpr48j7",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 9179842
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1phgz7te6xt9kc325j5je7jp5y7s4wala2",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 7737825
+      },
+      {
+        "scriptpubkey_address": "bc1qtpg2zn8x08tptfgv52ffnu9tvv973pe3",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1432429
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "2451f1d1c951f07fb8c4d235ef89216b4d901cab692cfa620da404661bcf708c",
+    "version": 2,
+    "locktime": 0,
+    "size": 413,
+    "weight": 1224,
+    "vsize": 306,
+    "fee": 9415,
+    "timestamp_offset": 196.279,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "adab11a6bd48ea4313b376cf739442b2792b0335da1efac10129cd10743ddeee",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qxuh5hjgkceq8zd62gae2wyks7d855dd8",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 5789317
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qsrrdywynndwuprx7t73gzqh3cuua3d9f",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3308266
+      },
+      {
+        "scriptpubkey_address": "bc1q5gqtlkz3rjjnax3xdnnnra7pnv208ql3",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2471636
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "cbd055cae9998aa23c9df2758822f974ee24dc50c40a3bc5ec9e0ac6a8cc2fe1",
+    "version": 2,
+    "locktime": 0,
+    "size": 317,
+    "weight": 940,
+    "vsize": 235,
+    "fee": 6513,
+    "timestamp_offset": 200.254,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "e4e0121be1de730dd3615553f4574e3d3bf25b3b39b0c0dd7f95afcdff6aa7fa",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qes2qznqkhrcy29nvvc7e446qje5hpwgt",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 602421
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3rbBCJMV2oE99UW2GgfFqVp8PmhQV562b",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 425865
+      },
+      {
+        "scriptpubkey_address": "bc1qya7phszhsflwdk9vxkw79djutkc5z4sj",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 170043
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "7e2a2249649adf7084c0a4ccddafb47e6610df53648d022480f5101f2209bc98",
+    "version": 2,
+    "locktime": 0,
+    "size": 313,
+    "weight": 928,
+    "vsize": 232,
+    "fee": 4282,
+    "timestamp_offset": 202.034,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "f336fdc395233d19b0c439bb10252bd450e45940f6b41972e68c0906e91b179a",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qxsn7vz8262yt7ntc8grsnhlg2hzhyqts",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4514698
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q4ee84l8dkgwastul7wq53pujvdnypv90",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2706631
+      },
+      {
+        "scriptpubkey_address": "bc1qsq58exlwre5s8sklh2vly5pme2dx3y07",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1803785
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "ab5f46e3a738e1c6ffbe5cd7587d8cedd73d3ecbe5993362c8536c082a3d2182",
+    "version": 2,
+    "locktime": 0,
+    "size": 209,
+    "weight": 620,
+    "vsize": 155,
+    "fee": 3636,
+    "timestamp_offset": 204.213,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "65a4c59c6526316896aa0e626546c899a9266082cb5d85635e7f48001ada68ff",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qw0ghfqdwv3k8wvsju4u56ugc9gpr48j7",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4382413
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "327S6dRCEym3F1GvE68jKDQu1GdN7r2jp",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3336467
+      },
+      {
+        "scriptpubkey_address": "bc1qxp6m77ta4mxwd5fkyq66ks7k4p5wfxk2",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1042310
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "679891eff384bae29e4f06625d1bb5571a77737024265f6e0ba5f8c3cbcc47f9",
+    "version": 2,
+    "locktime": 0,
+    "size": 191,
+    "weight": 568,
+    "vsize": 142,
+    "fee": 5713,
+    "timestamp_offset": 206.241,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "d3125a1f94eb045bc9c6e1f5f2483f1a9c1efcb23a3c79a4d26ecb1d9e3689cb",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qtpg2zn8x08tptfgv52ffnu9tvv973pe3",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 825419
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3gYkFwNdFPd93ocw2V5yjcwhFbkPfZGLA",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 376776
+      },
+      {
+        "scriptpubkey_address": "bc1qwlmllnk7uemxekmsmmm3g23xaq3j23u0",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 442930
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "57e895bc1a4cb20c3351d40958fd30db2a5a0ce00a23a8a9739a84cbe49ed4b7",
+    "version": 2,
+    "locktime": 0,
+    "size": 376,
+    "weight": 1116,
+    "vsize": 279,
+    "fee": 11207,
+    "timestamp_offset": 208.067,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "9120144ae3ac5989f6b19fbf107eac7a05dc0c138031bc667d83deb055dc2fa3",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qya7phszhsflwdk9vxkw79djutkc5z4sj",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 2069136
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q3fwd7e8krdzvspnjc8n4x3gjq6fj8pxd",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1246628
+      },
+      {
+        "scriptpubkey_address": "bc1q83dlrtppwf0kqy4yajgz7q6fxyrxrrxl",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 811301
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "e1531b7ccd74866a72f26ccf472fc1bd4063d2cbd430995ccf7a002456b83137",
+    "version": 2,
+    "locktime": 0,
+    "size": 288,
+    "weight": 856,
+    "vsize": 214,
+    "fee": 2307,
+    "timestamp_offset": 209.937,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "02cbe9a4880bbe777f13d1c3a993db1d6b10af778166b1edeb04e801d4c11a10",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qtpg2zn8x08tptfgv52ffnu9tvv973pe3",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 2897534
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qya7phszhsflwdk9vxkw79djutkc5z4sj",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1054219
+      },
+      {
+        "scriptpubkey_address": "bc1qtehywlhg95nfeuny60vj6lsrpej3cjvg",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1841008
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "296da0768f1e893d8efdac63af7ebd84dad7b92823b6cfffefb942537db02b15",
+    "version": 2,
+    "locktime": 0,
+    "size": 207,
+    "weight": 616,
+    "vsize": 154,
+    "fee": 4269,
+    "timestamp_offset": 213.234,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "5876049db2ab5f26987fb3533d5c59394139dcde473b92f272e80ec1f38a61d3",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q7z6zjqs3dzspt3spdezkv3dzu75q264h",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 3477421
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q3uq47q67zqs3u6mlp4kxxa3vh3ec36lk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2802189
+      },
+      {
+        "scriptpubkey_address": "bc1qxsn7vz8262yt7ntc8grsnhlg2hzhyqts",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 670963
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "02f539a0e603cdb362421974ef356bebb4ae61f86b55ff328bcea7657791c222",
+    "version": 2,
+    "locktime": 0,
+    "size": 222,
+    "weight": 660,
+    "vsize": 165,
+    "fee": 5753,
+    "timestamp_offset": 216.586,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "ff8073c8110f86b5caba6e00bbfb035ad3ed2ee8ce0fc47367cb39f911f7ad39",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qxp6m77ta4mxwd5fkyq66ks7k4p5wfxk2",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 10223235
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3vDDXoNEyfoGHERmJWB6S6WvcXZVp9JMP",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 6756441
+      },
+      {
+        "scriptpubkey_address": "bc1qxp6m77ta4mxwd5fkyq66ks7k4p5wfxk2",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3461041
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "503e36298b8a03d8419f189edee88d9e19cdd543f35c2bc8387c8b9b74f280e7",
+    "version": 2,
+    "locktime": 0,
+    "size": 405,
+    "weight": 1200,
+    "vsize": 300,
+    "fee": 5682,
+    "timestamp_offset": 219.478,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "beffa6882f79f57de04e723643897b44eeb11f05dec20a7f2cd9b4d1ab38ce96",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qvfg93vp6mnmkxlhpsw7ff7y44z6zmua2",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 8638613
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1phgz7te6xt9kc325j5je7jp5y7s4wala2",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 7055406
+      },
+      {
+        "scriptpubkey_address": "bc1qxsn7vz8262yt7ntc8grsnhlg2hzhyqts",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1577525
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "7784d2a506733c9befef4362a0650218d814079caa1f3c9dcd933695542a5bd2",
+    "version": 2,
+    "locktime": 0,
+    "size": 332,
+    "weight": 984,
+    "vsize": 246,
+    "fee": 3238,
+    "timestamp_offset": 222.092,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "6eb502e86977f29216ae3a5a22cfcff8f5a276865c30d7f74b642068226dc3c9",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qwlmllnk7uemxekmsmmm3g23xaq3j23u0",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 2716765
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qxp6m77ta4mxwd5fkyq66ks7k4p5wfxk2",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1728410
+      },
+      {
+        "scriptpubkey_address": "bc1qwlmllnk7uemxekmsmmm3g23xaq3j23u0",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 985117
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "5c0b02b7f6f140e47d93f6c8dfa7d7b500113efa6f0f51f0b199540c6a2dedc1",
+    "version": 2,
+    "locktime": 0,
+    "size": 332,
+    "weight": 984,
+    "vsize": 246,
+    "fee": 8831,
+    "timestamp_offset": 225.754,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "a7ebd3fb6925b128604c70aa1821004394a4b9854545f062217c937ef3e14e85",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qya7phszhsflwdk9vxkw79djutkc5z4sj",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 7949287
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q5gqtlkz3rjjnax3xdnnnra7pnv208ql3",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 5366644
+      },
+      {
+        "scriptpubkey_address": "bc1qxuh5hjgkceq8zd62gae2wyks7d855dd8",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2573812
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "725e15e505dfcac163af287154d92fb04866c9a7478b4f47cff01ae16b386573",
+    "version": 2,
+    "locktime": 0,
+    "size": 341,
+    "weight": 1012,
+    "vsize": 253,
+    "fee": 6817,
+    "timestamp_offset": 229.481,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "76b87df24cdde90dc076cfb8c083388185165250b96bb51effa559859868b55d",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q0zv8yrkcwsyk29l90eew54yd6y7hghzj",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4241349
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q4ee84l8dkgwastul7wq53pujvdnypv90",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3038292
+      },
+      {
+        "scriptpubkey_address": "bc1qes2qznqkhrcy29nvvc7e446qje5hpwgt",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1196240
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "4f7a7374e7a879b86aa7cad04080ebe208036fa30a89a7aa15b3deb980dab954",
+    "version": 2,
+    "locktime": 0,
+    "size": 303,
+    "weight": 900,
+    "vsize": 225,
+    "fee": 7857,
+    "timestamp_offset": 232.265,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "51c02df05b0dffb332a0ad68a8638c9ce01fc2719b28f3ab07fd866f8bd02b1f",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q2ah9nth5k52cnk5uaym9p3hrl9mckltp",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 3708780
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q83dlrtppwf0kqy4yajgz7q6fxyrxrrxl",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1988085
+      },
+      {
+        "scriptpubkey_address": "bc1qgmduc29arcw3k7vcgx9rmpx8e6rwn9ay",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1712838
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "b69d636761f5cd03a0c016f0d3004e67810fc1ec29a9c3c7ada6df91adb347d8",
+    "version": 2,
+    "locktime": 0,
+    "size": 322,
+    "weight": 956,
+    "vsize": 239,
+    "fee": 5759,
+    "timestamp_offset": 233.693,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "1202f3f29d3a9c2eaa5c6b2dc4b4d95f501ed30f5829a97cf6c41e337fe74a13",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qg4qrng69lr72pdtdejhmc6hsa67l9l2m",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4199282
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1paah84lfzuwyfrfgw259d2527mhhggf9u",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3216392
+      },
+      {
+        "scriptpubkey_address": "bc1q4ee84l8dkgwastul7wq53pujvdnypv90",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 977131
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "2a50e0131a8309da74855a6e87cdf2f453042e088ceaf5dbcc8eba828fa9d235",
+    "version": 2,
+    "locktime": 0,
+    "size": 249,
+    "weight": 740,
+    "vsize": 185,
+    "fee": 5545,
+    "timestamp_offset": 236.468,
+    "scenario": "burst_velocity",
+    "label_hint": "medium",
+    "description": "Elevated short-window broadcast velocity sequence.",
+    "vin": [
+      {
+        "txid": "f7371a859d24686e0e1fbc2677fd9d30b73e22f1b127b9c2422c947a824e8164",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qrsavzr9c3lhs38fr8kv4ncxlesg86jgv",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 24872907
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qcaf5nxyz7nftmry5mgde5x6c54spaqxe",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 20391236
+      },
+      {
+        "scriptpubkey_address": "bc1q0lkyqzz9xul6hrl9uy8k5tl7mzwcpqgc",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4476126
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "8ff373d0655c6ab30162108c9dcb0c89fbebd5ffb1f4631473b2d04c110b4b28",
+    "version": 2,
+    "locktime": 0,
+    "size": 249,
+    "weight": 740,
+    "vsize": 185,
+    "fee": 8677,
+    "timestamp_offset": 236.588,
+    "scenario": "burst_velocity",
+    "label_hint": "medium",
+    "description": "Elevated short-window broadcast velocity sequence.",
+    "vin": [
+      {
+        "txid": "2a50e0131a8309da74855a6e87cdf2f453042e088ceaf5dbcc8eba828fa9d235",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qcaf5nxyz7nftmry5mgde5x6c54spaqxe",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 20391236
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qrmydmu50wjkr2w7ef4qgqkxztdvnd5za",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 16713698
+      },
+      {
+        "scriptpubkey_address": "bc1q74t8kldd8mgxj8p9v3gwyxudphn37ht4",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3668861
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "0e5597ff699ba503836da46b4aa99d69405a424873e5d2ea8b2e4b4d86ffe5d4",
+    "version": 2,
+    "locktime": 0,
+    "size": 364,
+    "weight": 1080,
+    "vsize": 270,
+    "fee": 5138,
+    "timestamp_offset": 238.845,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "7152873cf20be221c9b0217692e34da82582c69a1f793b2b6e29f121c77d84b7",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qhk70zzstjf4vmrxja8msn5r9fqy74dvx",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 9435735
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q443n3dlj4lrdegtl3ej00a6ecv20acwk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 8470065
+      },
+      {
+        "scriptpubkey_address": "bc1qxp6m77ta4mxwd5fkyq66ks7k4p5wfxk2",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 960532
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "9125d30c16455f72209ba7f8079ca43fe803df1ac73037ce82d305790af47cf6",
+    "version": 2,
+    "locktime": 0,
+    "size": 222,
+    "weight": 660,
+    "vsize": 165,
+    "fee": 5320,
+    "timestamp_offset": 242.213,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "9f45e72851d75c3a111f1c6ff73dd4180dfff4ec2957acac27382fa001e254ae",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qmluvyvu2qq37hrwsnc5s7k4eceq292r7",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 4017786
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qz75qnh6uetk4hufdnvw7l5acd9rhzm9f",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2100732
+      },
+      {
+        "scriptpubkey_address": "bc1qwxfdchpum2v3lxgqqgnu30sudlmntt6s",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1911734
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "9f6e88a7bc58b6e0ccefcfc5b2d7272d44596144ccb12b854d9d533c2b71f556",
+    "version": 2,
+    "locktime": 0,
+    "size": 363,
+    "weight": 1076,
+    "vsize": 269,
+    "fee": 7501,
+    "timestamp_offset": 244.219,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "2def1cecef82bcfed723054971faedf9ce66d85d5de501021f61032b6bad4661",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qxp6m77ta4mxwd5fkyq66ks7k4p5wfxk2",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 10041626
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qwxfdchpum2v3lxgqqgnu30sudlmntt6s",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 8923155
+      },
+      {
+        "scriptpubkey_address": "bc1qw0ghfqdwv3k8wvsju4u56ugc9gpr48j7",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1110970
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "b9ae5c4268cbe50f29d6fa034425602ba5dfd7805206b73dd0223e8696f46695",
+    "version": 2,
+    "locktime": 0,
+    "size": 225,
+    "weight": 668,
+    "vsize": 167,
+    "fee": 2772,
+    "timestamp_offset": 246.256,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "dc8efb92857d3b98ed4e17c491cce66cc79897d723767c7ec52e2be823e398a6",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qes2qznqkhrcy29nvvc7e446qje5hpwgt",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 9111299
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qw2m0vwvms7xakaxzrpnsk7v33vfl6a70",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 8068899
+      },
+      {
+        "scriptpubkey_address": "bc1qvfg93vp6mnmkxlhpsw7ff7y44z6zmua2",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1039628
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "38d93c6c37cdc864929f16a2ef81a3124ff3245371054994627a7079f493d7f7",
+    "version": 2,
+    "locktime": 0,
+    "size": 379,
+    "weight": 1124,
+    "vsize": 281,
+    "fee": 4763,
+    "timestamp_offset": 249.442,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "fcaa74f34329974036758d34a8367632884556704eece39cf5a57d115728950e",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qhk70zzstjf4vmrxja8msn5r9fqy74dvx",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 355779
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q4ee84l8dkgwastul7wq53pujvdnypv90",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 215275
+      },
+      {
+        "scriptpubkey_address": "bc1qz75qnh6uetk4hufdnvw7l5acd9rhzm9f",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 135741
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "ee793ca734851cb73b2ffc62436e4c08fb049ff1089417f158a646766011e97e",
+    "version": 2,
+    "locktime": 0,
+    "size": 203,
+    "weight": 604,
+    "vsize": 151,
+    "fee": 3174,
+    "timestamp_offset": 253.546,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "c02bcab589ad5dd83a6886836193e9a6d977c5fc31ebf52b2fe3c892c0b04133",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qya7phszhsflwdk9vxkw79djutkc5z4sj",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 2064064
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "327S6dRCEym3F1GvE68jKDQu1GdN7r2jp",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 805282
+      },
+      {
+        "scriptpubkey_address": "bc1qsrrdywynndwuprx7t73gzqh3cuua3d9f",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1255608
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "be48417bd816d792ca962a2bdf88b1413d5a31434e235ea163084ef8daa6eafd",
+    "version": 2,
+    "locktime": 0,
+    "size": 267,
+    "weight": 792,
+    "vsize": 198,
+    "fee": 2206,
+    "timestamp_offset": 255.363,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "32a1556b83d0794c17b521d526d2e4de40dba5172b78a38570cc040ddc9b176b",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qmr7e9tsrmnwt4l7xhej98rla9zggvxpf",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 1579098
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q7su0zw8m5jf85u2x5pw988fsmfeagq7y",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1214906
+      },
+      {
+        "scriptpubkey_address": "bc1qskns6nfvdfcjywh4nx9je537vvuqqru9",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 361986
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "3867166de7534fab4a196e9dfd011fe7369b7d65fa75bfa3e2d91b2db57cb08f",
+    "version": 2,
+    "locktime": 0,
+    "size": 329,
+    "weight": 976,
+    "vsize": 244,
+    "fee": 4315,
+    "timestamp_offset": 257.828,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "28dd1958c590bbec15059e78c833f9ce94381bff8d7290aabfb8092ee59874e5",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qmr7e9tsrmnwt4l7xhej98rla9zggvxpf",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 10023813
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qwgg0r0fwrgu5njml2g3ddfjh6j9e02rk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 6929134
+      },
+      {
+        "scriptpubkey_address": "bc1qhk70zzstjf4vmrxja8msn5r9fqy74dvx",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3090364
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "ece8be65c5ef5e65ea10826672fcd98ff0fe9599725d14c78c5084a4959c5543",
+    "version": 2,
+    "locktime": 0,
+    "size": 264,
+    "weight": 784,
+    "vsize": 196,
+    "fee": 2564,
+    "timestamp_offset": 260.98,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "14e070456ac1da16d98a9b6b8e8537c3c169c346cf907f0b180f1a93a6182026",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qg4qrng69lr72pdtdejhmc6hsa67l9l2m",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 2784980
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "342eESKS1AcxSwKLN9FN7JMmJr252VQLk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1088719
+      },
+      {
+        "scriptpubkey_address": "bc1q4w7v0ruhpeguemfyd0aexp2yzq09qgn8",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1693697
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "0cd1d275cf4c9997623f46aec075b7c26c90382e586a107962c56edbe6588d87",
+    "version": 2,
+    "locktime": 0,
+    "size": 261,
+    "weight": 776,
+    "vsize": 194,
+    "fee": 3314,
+    "timestamp_offset": 263.641,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "50361a7720f2b8c1a3aae8c44d99ed8ec5f8ccd413d86ebdc640ece28706036f",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qv94rffqr7g7l5mlx3lmll8l5t46p4rzm",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 697605
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1pl23z96vwzcm5y2khfd7az2d8qe2h5xqj",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 350960
+      },
+      {
+        "scriptpubkey_address": "bc1q2ah9nth5k52cnk5uaym9p3hrl9mckltp",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 343331
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "2b1f02807b32b9d73342e99b5412a1cbe5c7c449d1fb50b1428b3013ec5b6892",
+    "version": 2,
+    "locktime": 0,
+    "size": 384,
+    "weight": 1140,
+    "vsize": 285,
+    "fee": 8590,
+    "timestamp_offset": 266.966,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "ad84a76adcbb80a3f21a1e5df52583622d3b527521c5bf3d042f490f21b40239",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qwxfdchpum2v3lxgqqgnu30sudlmntt6s",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 10636733
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1pvj7xtey2cl3zhhxlmnk03pdameyelg2q",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 9177589
+      },
+      {
+        "scriptpubkey_address": "bc1qwkm4dvqjch95ztxlgp3nep7v6p444erk",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1450554
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "fb806ebe3ecd8d430ec6266bbd05b9c589b6d559f0fa6b0f5358030e3b10999a",
+    "version": 2,
+    "locktime": 0,
+    "size": 206,
+    "weight": 612,
+    "vsize": 153,
+    "fee": 1390,
+    "timestamp_offset": 269.891,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "63e0f107cf751a8e0b7f02f4a4a390e01cfe1cfa266bb4ff9e38767413962fa3",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q9738l7ww7jxuu833cetwn36chjxf0llh",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 2536328
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qsq58exlwre5s8sklh2vly5pme2dx3y07",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1992323
+      },
+      {
+        "scriptpubkey_address": "bc1q7z6zjqs3dzspt3spdezkv3dzu75q264h",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 542615
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "a6fedff7f705bcb43ba7f2e0cf68872d7cba2ae54f5b3718f3cce202a9ca007b",
+    "version": 2,
+    "locktime": 0,
+    "size": 275,
+    "weight": 816,
+    "vsize": 204,
+    "fee": 5001,
+    "timestamp_offset": 271.639,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "be52af6466a72c2273857f43636283122f2aa39998d7dc0cf6feb902aa66aaa7",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q83dlrtppwf0kqy4yajgz7q6fxyrxrrxl",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 6902972
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3rbBCJMV2oE99UW2GgfFqVp8PmhQV562b",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4287691
+      },
+      {
+        "scriptpubkey_address": "bc1qzrts0nuc2kqd6sh62m9v83km5mtw6ltl",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2610280
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "b036f0002027430be353cfc01317131a75ac43c1fd70efda2a0961b1c26e9e0d",
+    "version": 2,
+    "locktime": 0,
+    "size": 268,
+    "weight": 796,
+    "vsize": 199,
+    "fee": 1573,
+    "timestamp_offset": 273.15,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "708122fd048750ac9e8b12fe3878f8b73f4b2beb59ab9c78776a9938c0cbeac6",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1q2hpqmqpkwrshwckme8g3xu3rvg9z5fv4",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 10278634
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "3gYkFwNdFPd93ocw2V5yjcwhFbkPfZGLA",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4890939
+      },
+      {
+        "scriptpubkey_address": "bc1qfatwxacx42mmxy5aafwgn2ukdvaw6lky",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 5386122
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "a36f9a25506a1a777bf8189cac3bb38fde7b5abb661e2d3fc8be09be8dfde765",
+    "version": 2,
+    "locktime": 0,
+    "size": 360,
+    "weight": 1068,
+    "vsize": 267,
+    "fee": 7957,
+    "timestamp_offset": 276.164,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "f259ad2c61e3e86bb477254564fe684c97f15786a0db80fef60e6644069d9563",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qxp6m77ta4mxwd5fkyq66ks7k4p5wfxk2",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 8043693
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qz75qnh6uetk4hufdnvw7l5acd9rhzm9f",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 6861233
+      },
+      {
+        "scriptpubkey_address": "bc1qc5758rpfm6dxvk6e3jnrmrg2zs72patx",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 1174503
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "b2991d173cd47d58d4cf78703eb8dadc2196353f59d9219402f748b4e5ef6a42",
+    "version": 2,
+    "locktime": 0,
+    "size": 302,
+    "weight": 896,
+    "vsize": 224,
+    "fee": 4769,
+    "timestamp_offset": 278.784,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "32f33e3e37b56817c36ed3d645cbcdefee936a25b5d5c1ea72ada71160e31125",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qz75qnh6uetk4hufdnvw7l5acd9rhzm9f",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 8035465
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1qes2qznqkhrcy29nvvc7e446qje5hpwgt",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4228820
+      },
+      {
+        "scriptpubkey_address": "bc1qg4qrng69lr72pdtdejhmc6hsa67l9l2m",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 3801876
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  },
+  {
+    "txid": "35e4e7309af6542ee6cda86e87bb68505ba17d7ede1279741b381e5f5e7fe221",
+    "version": 2,
+    "locktime": 0,
+    "size": 371,
+    "weight": 1100,
+    "vsize": 275,
+    "fee": 2278,
+    "timestamp_offset": 281.108,
+    "scenario": "normal",
+    "label_hint": "normal",
+    "description": "Routine peer-to-peer unconfirmed transaction.",
+    "vin": [
+      {
+        "txid": "403967a4b7807b395987d36db3f185dc968e08832d7a18080e84b3831c6c377c",
+        "vout": 0,
+        "is_coinbase": false,
+        "sequence": 4294967293,
+        "prevout": {
+          "scriptpubkey_address": "bc1qy0xxe8ty7clv7rh7qzr57pw6gg5w3r9h",
+          "scriptpubkey_type": "v0_p2wpkh",
+          "value": 6868473
+        }
+      }
+    ],
+    "vout": [
+      {
+        "scriptpubkey_address": "bc1q3fwd7e8krdzvspnjc8n4x3gjq6fj8pxd",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 2735717
+      },
+      {
+        "scriptpubkey_address": "bc1q3fwd7e8krdzvspnjc8n4x3gjq6fj8pxd",
+        "scriptpubkey_type": "v0_p2wpkh",
+        "value": 4130478
+      }
+    ],
+    "status": {
+      "confirmed": false,
+      "block_height": null,
+      "block_hash": null,
+      "block_time": null
+    }
+  }
+]
