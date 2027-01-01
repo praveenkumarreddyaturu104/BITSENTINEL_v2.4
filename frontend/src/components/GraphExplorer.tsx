@@ -5,6 +5,8 @@ import {
   ZoomIn,
   ZoomOut,
   Maximize2,
+  Minimize2,
+  Scan,
   RotateCcw,
   GitFork,
   Network,
@@ -70,11 +72,13 @@ export const GraphExplorer: React.FC<GraphExplorerProps> = ({
   onHopsChange,
   onSelectTxid,
 }) => {
+  const sectionRef = useRef<HTMLElement | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const cyRef = useRef<Core | null>(null);
   const [layoutKind, setLayoutKind] = useState<LayoutKind>('dagre');
   const [selectedNode, setSelectedNode] = useState<GraphNodeData | null>(null);
   const [copied, setCopied] = useState(false);
+  const [isFullscreen, setIsFullscreen] = useState(false);
 
   // Initialize Cytoscape once
   useEffect(() => {
@@ -285,6 +289,64 @@ export const GraphExplorer: React.FC<GraphExplorerProps> = ({
     cy.layout(buildLayoutOptions(layoutKind)).run();
   };
 
+  const toggleFullscreen = async () => {
+    const next = !isFullscreen;
+    setIsFullscreen(next);
+    try {
+      if (next && sectionRef.current && !document.fullscreenElement) {
+        await sectionRef.current.requestFullscreen?.();
+      } else if (!next && document.fullscreenElement) {
+        await document.exitFullscreen?.();
+      }
+    } catch {
+      // Fallback CSS fixed-inset fullscreen still works in webviews/iframes
+    }
+  };
+
+  useEffect(() => {
+    const onFullscreenChange = () => {
+      if (!document.fullscreenElement) {
+        setIsFullscreen((prev) => (prev ? false : prev));
+      }
+    };
+    const onKeyDown = (evt: KeyboardEvent) => {
+      if (evt.key === 'Escape' && isFullscreen) {
+        setIsFullscreen(false);
+        if (document.fullscreenElement) {
+          document.exitFullscreen?.().catch(() => {});
+        }
+      }
+    };
+    document.addEventListener('fullscreenchange', onFullscreenChange);
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('fullscreenchange', onFullscreenChange);
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [isFullscreen]);
+
+  // Refit Cytoscape canvas cleanly after entering or exiting fullscreen
+  useEffect(() => {
+    const cy = cyRef.current;
+    if (!cy) return;
+    const raf = window.requestAnimationFrame(() => {
+      cy.resize();
+      if (cy.elements().length > 0) {
+        cy.fit(undefined, isFullscreen ? 56 : 40);
+      }
+    });
+    const timer = window.setTimeout(() => {
+      cy.resize();
+      if (cy.elements().length > 0) {
+        cy.fit(undefined, isFullscreen ? 56 : 40);
+      }
+    }, 150);
+    return () => {
+      window.cancelAnimationFrame(raf);
+      window.clearTimeout(timer);
+    };
+  }, [isFullscreen]);
+
   const handleCopyId = async (value: string) => {
     try {
       await navigator.clipboard.writeText(value);
@@ -296,7 +358,15 @@ export const GraphExplorer: React.FC<GraphExplorerProps> = ({
   };
 
   return (
-    <section className="relative flex h-full min-h-0 flex-col rounded-xl border border-[#1F2937] bg-[#111827] overflow-hidden">
+    <section
+      ref={sectionRef}
+      data-fullscreen={isFullscreen ? 'true' : 'false'}
+      className={
+        isFullscreen
+          ? 'fixed inset-0 z-50 flex h-screen w-screen flex-col bg-[#090D16] overflow-hidden'
+          : 'relative flex h-full min-h-0 flex-col rounded-xl border border-[#1F2937] bg-[#111827] overflow-hidden'
+      }
+    >
       {/* Top Toolbar */}
       <div className="shrink-0 flex flex-wrap items-center justify-between gap-2 border-b border-[#1F2937] bg-[#0D1422] px-3 py-2">
         <div className="flex items-center gap-2 min-w-0">
@@ -388,19 +458,50 @@ export const GraphExplorer: React.FC<GraphExplorerProps> = ({
               type="button"
               onClick={handleFit}
               title="Fit graph"
+              aria-label="Fit graph"
               className="p-1 text-slate-400 hover:text-cyan-300 transition cursor-pointer"
             >
-              <Maximize2 className="h-3.5 w-3.5" />
+              <Scan className="h-3.5 w-3.5" />
             </button>
             <button
               type="button"
               onClick={handleReset}
               title="Reset layout"
+              aria-label="Reset layout"
               className="p-1 text-slate-400 hover:text-cyan-300 transition cursor-pointer"
             >
               <RotateCcw className="h-3.5 w-3.5" />
             </button>
+            <button
+              type="button"
+              onClick={() => void toggleFullscreen()}
+              title={isFullscreen ? 'Exit fullscreen (Esc)' : 'Fullscreen graph'}
+              aria-label={isFullscreen ? 'Exit fullscreen' : 'Fullscreen graph'}
+              aria-pressed={isFullscreen}
+              data-testid="graph-fullscreen-btn"
+              className={`border-l border-[#1F2937] p-1 transition cursor-pointer ${
+                isFullscreen
+                  ? 'bg-cyan-500/20 text-cyan-300 hover:bg-cyan-500/30'
+                  : 'text-slate-400 hover:text-cyan-300'
+              }`}
+            >
+              {isFullscreen ? (
+                <Minimize2 className="h-3.5 w-3.5" />
+              ) : (
+                <Maximize2 className="h-3.5 w-3.5" />
+              )}
+            </button>
           </div>
+          {isFullscreen && (
+            <button
+              type="button"
+              onClick={() => void toggleFullscreen()}
+              className="inline-flex items-center gap-1 rounded-md border border-cyan-500/40 bg-cyan-500/15 px-2 py-0.5 text-[10px] font-semibold text-cyan-200 hover:bg-cyan-500/25 cursor-pointer"
+            >
+              <X className="h-3 w-3" />
+              Exit (Esc)
+            </button>
+          )}
         </div>
       </div>
 
